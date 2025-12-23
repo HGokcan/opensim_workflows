@@ -1,7 +1,0 @@
-filetype pdb
-output waterbox.pdb
-tolerance 2.0
-structure water.pdb
-  number 64
-  inside cube 0. 0. 0. 10.
-end structure

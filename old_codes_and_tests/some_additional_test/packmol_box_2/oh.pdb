@@ -1,5 +1,0 @@
-HETATM    1  O    OH     0       0.000   0.000  -0.057  0.00  0.00           O1-
-HETATM    2  HO   OH     0       0.000   0.000   0.909  0.00  0.00           H  
-CONECT    1    2
-CONECT    2    1
-END
