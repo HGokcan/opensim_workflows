@@ -1,0 +1,32 @@
+name: openmm_sim
+channels:
+  - rmg
+  - conda-forge
+  - pytorch
+  - defaults
+  - omnia
+  - numba
+  - anaconda
+dependencies:
+  - python==3.12
+  - pyyaml
+  - h5py
+  - openbabel
+  - numba
+  - openmm
+  - openff-toolkit
+  - openmmtools
+  - openmmforcefields
+  - openmm-ml
+  - nnpops
+  - torchani
+  - ase
+  - scikit-learn
+  - ambertools
+  - mdtraj
+  - pip
+  - pip: 
+    - mace-torch
+    - urllib3
+    - requests
+  
