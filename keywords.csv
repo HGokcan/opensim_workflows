@@ -1,0 +1,27 @@
+keyword,explanation,default,required to be given
+protein,PDB file for protein, None,Yes
+ligand, SDF file for ligand, None,if not given only protein is handled
+fmax, force convergence criteria for AIMNet2 optimization for ligand,0.003, No
+frms, coordinate convergence criteria for AIMNet2 optimization for ligand,0.002 No
+theory, AIMNet2 model, b973c, No
+ligand_force_field, MM force field for organic molecules, gaff-2.11, No
+protein_force_field, MM force field for protein, amber/ff14SB.xml, No
+protonate, If input file should be automatically protonated using pkaani results (never trust any pka predictor 100% and all neutral HIS are defined as HIE),False,No
+vacuum, If the simulation in vacuum (currently this is useless), False,No
+explicit, If solvent(water) will be explicitly added (when false implicit solvent is used), True, No
+water_model, Model for water (most widely used is TIP3P), tip3p, No
+water_force_field, MM force field for water, amber/tip3p_standard.xml for explicit and 'implicit/obc2.xml' for implicit, No
+solvent_padding, The padding distance for explicit solvent in angstrom,12, No
+ionic_strength, In explicit solvation simulations this will be used for adding ions after solvating system (unit in molar),0.15,No
+ion_positive, positive ions to explicitly add,Na+,No 
+ion_negative, negative ions to explicitly add,Cl-,No 
+chg_method, if we define it as aimnet partial charges of the ligand atoms will be computed with AIMNet2, aimnet,No
+step_size, Step size for simulation steps , 0.002, Yes
+nsteps, Number of production simulation steps (default is very small with default value and step size as 0.002 simulation will correspond to 20ps), 10000,Yes
+heat_steps, Number of simulation steps to warm up system from 0 to requested simulation temperature (default is very small),5000, Yes
+eq_steps, Number of simulation steps to equilibrate system from 0 to requested simulation temperature (default is very small),5000, Yes
+report_interval, In how many steps the simulation report is requested (it is up to you so you can chose according to step size and total simulation time),100,Yes
+temperature, Simulation temperature, 300,No
+restraint_force, the force for restraining positions during minimization and heating which will be reduced to 0 gradually while equilibrating,500, No
+soluteDielectric, dielectric constant for solute molecules if implicit solvent is use (when explicit is set to False), 1, No
+solventDielectric, dielectric constant for implicit solvent (default is set to water when explicit is set to False and ), 80, No

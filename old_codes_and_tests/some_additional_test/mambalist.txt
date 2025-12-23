@@ -1,0 +1,167 @@
+ 1735  conda install -c conda-forge mamba
+ 1736  mamba create -n nnparam python=3.10 --yes
+ 1737  mamba init
+ 1745  mamba install -c "openmdao/label/OpenMDAO-Framework" pyevolve
+ 1746  mamba install python=3.6
+ 1747  mamba install python=2.7
+ 1748  mamba inactivate
+ 1749  mamba create -n nnparam python=2.7 --yes
+ 1750  mamba create -n nnparam python=3.6 --yes
+ 1755  mamba install -c conda-forge rdkit
+ 1756  mamba install python=3.8
+ 1757  mamba install -c anaconda pip\n
+ 1766  mamba create -n nnparam python=3.9 --yes
+ 1767  mamba install -c anaconda pip
+ 1768  mamba install openmmforcefields -c conda-forge -y
+ 1769  mamba install -c conda-forge openbabel -y
+ 1770  mamba install -c conda-forge termcolor
+ 1771  mamba install -c anaconda typing
+ 1773  mamba create -n genetic python=2.7 --yes
+ 1774  mamba activate genetic
+ 1784  mamba activate nnparam
+ 2068  mamba install -c numba numba
+ 2559  mamba install -c anaconda seaborn
+ 2598  mamba install -c bokeh bokeh
+ 2612  mamba install -c conda-forge py3dmol
+ 3269  mamba install anaconda::networkx
+ 3666  mamba install seaborn
+ 3667  mamba install sklearn
+ 3668  mamba install scikit-learn
+ 3861  mamba install deepcopy
+ 4566  mamba install numba::numba
+ 4567  mamba install anaconda::yaml
+ 4568  mamba install anaconda::babel
+ 4572  mamba install openeye::openeye-toolkits
+ 4573  mamba install anaconda::pandas numba::numba conda-forge::psutil anaconda::yaml
+ 4574  mamba install conda-forge::ase anaconda::babel anaconda::babel
+ 4629  mamba install bioconda::bioservices
+ 4630  mamba install bioconda/label/cf201901::bioservices
+ 5509  mamba install anaconda::scikit-learn=1.4.2
+ 5510  mamba update --all
+ 5511  mamba install conda-forge scikit-learn
+ 5512  mamba install scikit-learn=1.4.2
+ 5513  mamba install scikit-learn=1.4
+ 5514  mamba update scikit-learn
+ 5515  mamba install -c intel mkl
+ 5596  mamba install install conda-forge::ambertools
+ 5597  mamba install -c conda-forge pdbfixer
+ 5727  mamba install plotly::plotly
+ 6353  mamba install rdkit::rdkit
+ 6357  mamba install -c conda-forge torchani
+ 6358  mamba install -c conda-forge ase
+ 6367  mamba install -c intel mkl==2021.1.1
+ 6368  mamba install -c main mkl
+ 6376  mamba install pybel
+ 6377  mamba install -c bioconda pybel
+ 6378  mamba install -c openbabel openbabel
+ 6379  mamba install openbabel
+ 6380  mamba search openbabel --channel conda-forge
+ 6430  mamba install numba
+ 6544  mamba install -y pytorch pytorch-cuda=12.1 -c pytorch -c nvidia
+ 6632  mamba install conda-forge::cairosvg
+ 6879  mamba install paramol -c jmorado -c ambermd -c conda-forge -c omnia -c rdkit -c anaconda
+ 6973  mamba install conda-forge::scikit-learn
+ 7163  mamba install install -c conda-forge gemmi
+ 7164  mamba conda-forge::scipy
+ 7171  mamba install -c conda-forge gemmi
+ 7172  mamba install conda-forge::scipy
+ 7173  mamba install conda-forge::numpy
+ 7175  mamba install conda-forge::sphinx
+ 7176  mamba install conda-forge::sphinx_rtd_theme
+ 7177  mamba install conda-forge::myst-parser
+ 7178  mamba install conda-forge::sphinx-autodoc-typehints
+ 7188  mamba install conda-forge::sphinx-markdown-tables
+ 7339  mamba install conda-forge::biopandas
+ 7394  mamba install anaconda::wget
+ 8117  mamba install qcelemental ase
+ 8120  mamba install ase
+ 8233  mamba install conda-forge::func_timeout
+ 8353  mamba install conda-forge::pymol-open-source
+ 8354  mamba install conda-forge::parmed
+ 8355  mamba install qcelemental
+ 8356  mamba install xtb-python
+ 8357  mamba install conda-forge::biopython
+ 8358  mamba install conda-forge::rdkit
+ 8359  mamba install -c openeye openeye-toolkits
+ 8360  mamba install anaconda::requests
+ 8391  mamba install pytorch::pytorch torchvision torchaudio -c pytorch
+ 8392  mamba install conda-forge::psutil
+ 8659  mamba install anaconda::scikit-learn
+ 8663  mamba install conda-forge::ase
+ 8664  mamba install conda-forge::torchani
+ 8669  mamba install pytorch::pytorch=2.6.0
+ 8670  mamba install pytorch=2.6.0
+ 8671  mamba install setuptools=58.2.0
+ 8676  mamba install anaconda::seaborn
+ 8677  mamba install conda-forge::matplotlib
+ 8678  mamba install anaconda::pandas
+ 8682  mamba install conda-forge::setuptools
+ 8690  mamba install conda-forge::build
+ 8691  mamba install conda-forge::python-build
+ 8977  mamba install pytorch==2.4.0 torchvision==0.19.0 torchaudio==2.4.0 -c pytorch
+ 8993  mamba install pytorch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 -c pytorch
+ 8995  mamba nstall conda-forge::pytorch
+ 9087  mamba install anaconda::pyyaml
+ 9088  mamba install jax -c conda-forge
+ 9124  mamba install anaconda::pyyaml conda-forge::h5py conda-forge::h5py
+ 9125  mamba install -c conda-forge openmm-xtb
+ 9215  mamba install anaconda::pyyaml conda-forge::h5py conda-forge::openbabel
+ 9253  mamba install conda-forge::ambertools
+ 9283  mamba install openff-interchange -c conda-forge
+ 9285  mamba install conda-forge::openmmforcefields
+ 9381  mamba clean -i
+ 9382  mamba clean -t
+ 9383  mamba clean -c
+ 9385  mamba clean -a
+ 9391  mamba clean -i -t -c
+ 9392  mamba create -n "aimcenter" python=3.12
+ 9393  mamba activate aimcenter
+ 9394  mamba install conda-forge::pytorch
+ 9521  mamba create -n openbiosim "python<3.13"
+ 9522  mamba deactivate
+ 9523  mamba create -n openbiosim python==3.12
+ 9524  mamba install -c conda-forge -c openbiosim sire
+ 9526  mamba create -n openbiosim python==3.11
+ 9527  mamba activate openbiosim
+ 9528  mamba install -c conda-forge -c openbiosim sire=2024.1.0
+ 9586  mamba install conda-forge::h5py
+ 9588  mamba install conda-forge::openbabel
+ 9589  mamba install -c conda-forge openmm
+ 9590  mamba install conda-forge::openff-toolkit
+ 9591  mamba install openmmtools
+ 9592  mamba install -c conda-forge openmm-ml
+ 9710  mamba install anaconda::h5py
+ 9714  mamba install bioconda::pybel
+ 9873  mamba install -c conda-forge google-colab
+ 9877  mamba install -c conda-forge jupyterlab notebook
+ 9879  mamba install -c conda-forge nodejs
+ 9884  micromamba shell init
+ 9888  mamba update conda
+ 9889  which mamba
+ 9890  history | grep mamba
+ 9891  mamba shell init
+ 9910  mamba uninstall condacolab
+ 9911  mamba remove condacolab
+ 9940  mamba install conda-forge::xtb
+ 9944  mamba remove xtb
+ 9947  mamba env create -f environment.yaml
+ 9949  mamba activate openadmet
+ 9951  mamba remove -n openadmet --all
+ 9973  mamba install -c conda-forge jupyterlab
+10079  mamba install conda-forge::torchani
+10082  mamba install conda-forge::ase
+10084  mamba install anaconda::scikit-learn
+10169  mamba install conda-forge::openmmforcefields
+10255  mamba install -c conda-forge openmm-xtb
+10266  mamba install -c conda-forge openmm-xtb
+10317  mamba install -c conda-forge nnpops
+10365  mamba install -c conda-forge mbuild
+10366  mamba install -c conda-forge -c omnia foyer
+10371  mamba install -c conda-forge mbuild
+10384* mamba update python
+10387  mamba install -c conda-forge -c mosdef -c omnia mbuild
+10389  mamba config --add channels omnia
+10393  mamba install mbuild
+10396* mamba install -c conda-forge -c mosdef -c omnia mbuild
+10552  history | grep mamba
+10721  mamba install conda-forge::ambertools

@@ -1,0 +1,329 @@
+
+
+Input Details:
+
+pdbdir : /Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/npt_simulation/protein_classical_FF/dont_perform_protonation/
+protein_force_field : amber14/protein.ff14SB.xml
+protonate : False
+nsteps : 10000
+step_size : 0.002
+temperature : 300
+heat_steps : 5000
+restraint_force : 500
+eq_steps : 5000
+report_interval : 100
+vacuum : False
+explicit : True
+pbc : True
+ensemble : npt
+water_model : tip3p
+solvent_padding : 12
+ionic_strength : 0.15
+ion_positive : Na+
+ion_negative : Cl-
+reporter_type : gromacs
+writetrj : True
+writetrj_pdb : True
+strip_waters : False
+report_heat : True
+report_equil : True
+savedir : npt_classical_epxlicit_no_protonation
+logfile : npt_classical_epxlicit_no_protonation.log
+
+
+==========================================================================================
+
+
+
+Creating System for Simulation of 2ayt_GOL_400_B_ASH80-ARG81_protein_with_conect...
+   Input has 49 atoms
+   Total charge of the system is 1
+   Adding solvent...
+     Solvated system has 1555 atoms
+   Explicit solvent
+   Protein residues: ['ACE', 'ASH', 'ARG', 'NME']
+   Ligand residues: []
+   Number of waters: 501
+   Number of ions: 3
+==========================================================================================
+
+Using Periodic Boundry Conditions
+
+
+Minimizing ...
+
+     Step 1.
+
+     Setting up simulation context. 
+     There is no CustomExternalForce
+     Applying restraint to heavy atoms
+       Restraint force constant k=10 kcal/(A**2 mol) 
+     Setting up positions to starting structure.
+     Context has PBC
+       Box Vectors: 
+          Vec3(x=2.5818237550425884, y=0.0, z=0.0) nm
+          Vec3(x=0.0, y=2.5818237550425884, z=0.0) nm
+          Vec3(x=0.0, y=0.0, z=2.5818237550425884) nm
+
+
+     Start minimizing     |  System volume =17.2100 nm^3
+     Finished minimizing  |  System volume =17.2100 nm^3
+
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+     Step 2.
+
+     Removing previous CustomExternalForce
+     Applying restraint to heavy atoms if they are not on water or are not ions
+       Restraint force constant k=10 kcal/(A**2 mol) 
+     Reinitialized context.
+
+
+
+     Start minimizing     |  System volume =17.2100 nm^3
+     Finished minimizing  |  System volume =17.2100 nm^3
+
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+     Step 3.
+
+     Removing previous CustomExternalForce
+     Applying restraint to protein backbone atoms
+       Restraint force constant k=10 kcal/(A**2 mol) 
+     Reinitialized context.
+
+
+
+     Start minimizing     |  System volume =17.2100 nm^3
+     Finished minimizing  |  System volume =17.2100 nm^3
+
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+     Step 4.
+
+     Removing previous CustomExternalForce
+     There is no CustomExternalForce
+     Reinitialized context.
+
+
+
+     Start minimizing     |  System volume =17.2100 nm^3
+     Finished minimizing  |  System volume =17.2100 nm^3
+
+
+
+------------------------------------------------------------------------------------------
+
+Warming up the system  with NVT ensemble...
+
+
+     Step 5.
+
+     There is no CustomExternalForce
+     Applying restraint to protein backbone atoms
+       Restraint force constant k=500.0 kcal/(A**2 mol) 
+     Reinitialized context.
+
+     Start heating...
+
+     ( 0 ) Simulation Temperature (K) =  0.0    |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 1 ) Simulation Temperature (K) =  10.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 2 ) Simulation Temperature (K) =  20.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 3 ) Simulation Temperature (K) =  30.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 4 ) Simulation Temperature (K) =  40.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 5 ) Simulation Temperature (K) =  50.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 6 ) Simulation Temperature (K) =  60.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 7 ) Simulation Temperature (K) =  70.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 8 ) Simulation Temperature (K) =  80.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     ( 9 ) Simulation Temperature (K) =  90.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (10 ) Simulation Temperature (K) = 100.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (11 ) Simulation Temperature (K) = 110.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (12 ) Simulation Temperature (K) = 120.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (13 ) Simulation Temperature (K) = 130.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (14 ) Simulation Temperature (K) = 140.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (15 ) Simulation Temperature (K) = 150.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (16 ) Simulation Temperature (K) = 160.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (17 ) Simulation Temperature (K) = 170.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (18 ) Simulation Temperature (K) = 180.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (19 ) Simulation Temperature (K) = 190.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (20 ) Simulation Temperature (K) = 200.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (21 ) Simulation Temperature (K) = 210.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (22 ) Simulation Temperature (K) = 220.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (23 ) Simulation Temperature (K) = 230.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (24 ) Simulation Temperature (K) = 240.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (25 ) Simulation Temperature (K) = 250.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (26 ) Simulation Temperature (K) = 260.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (27 ) Simulation Temperature (K) = 270.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (28 ) Simulation Temperature (K) = 280.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (29 ) Simulation Temperature (K) = 290.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+     (30 ) Simulation Temperature (K) = 300.0   |  Nsteps = 161  |  Volume =17.2100 nm^3 
+
+
+     Total number of heat steps requested is 5000
+     Heating is performed in 5000 steps
+
+
+
+------------------------------------------------------------------------------------------
+
+Equilibrating  with NPT ensemble...
+
+
+     Step 6.
+
+     Using MonteCarloBarostat at 1bar & T=300.0. 
+     Using last CustomExternalForce
+     Reinitialized context.
+
+     Start equilibrating 
+
+     ( 0 ) Restraint constant = 500.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 1 ) Restraint constant = 450.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 2 ) Restraint constant = 400.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 3 ) Restraint constant = 350.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 4 ) Restraint constant = 300.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 5 ) Restraint constant = 250.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 6 ) Restraint constant = 200.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 7 ) Restraint constant = 150.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 8 ) Restraint constant = 100.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     ( 9 ) Restraint constant =  50.0  kcal/(A**2 mol)  |  Nsteps = 454  |  Volume =17.2100 nm^3 
+     (10 ) Restraint constant =  0.0   kcal/(A**2 mol)  |  Nsteps = 908  |  Volume =17.2100 nm^3 
+
+
+     Total number of equilibration steps requested is 5000
+     Equilibration is performed in 5448 steps
+
+
+
+------------------------------------------------------------------------------------------
+
+Production (NPT)...
+
+
+     Step 7.
+
+     Removing previous CustomExternalForce
+     There is no CustomExternalForce
+     Start simulation with 10000 steps ...
+
+       Finished 0.20 ps  |  System volume =17.2100 nm^3 
+       Finished 0.40 ps  |  System volume =17.2100 nm^3 
+       Finished 0.60 ps  |  System volume =17.2100 nm^3 
+       Finished 0.80 ps  |  System volume =17.2100 nm^3 
+       Finished 1.00 ps  |  System volume =17.2100 nm^3 
+       Finished 1.20 ps  |  System volume =17.2100 nm^3 
+       Finished 1.40 ps  |  System volume =17.2100 nm^3 
+       Finished 1.60 ps  |  System volume =17.2100 nm^3 
+       Finished 1.80 ps  |  System volume =17.2100 nm^3 
+       Finished 2.00 ps  |  System volume =17.2100 nm^3 
+       Finished 2.20 ps  |  System volume =17.2100 nm^3 
+       Finished 2.40 ps  |  System volume =17.2100 nm^3 
+       Finished 2.60 ps  |  System volume =17.2100 nm^3 
+       Finished 2.80 ps  |  System volume =17.2100 nm^3 
+       Finished 3.00 ps  |  System volume =17.2100 nm^3 
+       Finished 3.20 ps  |  System volume =17.2100 nm^3 
+       Finished 3.40 ps  |  System volume =17.2100 nm^3 
+       Finished 3.60 ps  |  System volume =17.2100 nm^3 
+       Finished 3.80 ps  |  System volume =17.2100 nm^3 
+       Finished 4.00 ps  |  System volume =17.2100 nm^3 
+       Finished 4.20 ps  |  System volume =17.2100 nm^3 
+       Finished 4.40 ps  |  System volume =17.2100 nm^3 
+       Finished 4.60 ps  |  System volume =17.2100 nm^3 
+       Finished 4.80 ps  |  System volume =17.2100 nm^3 
+       Finished 5.00 ps  |  System volume =17.2100 nm^3 
+       Finished 5.20 ps  |  System volume =17.2100 nm^3 
+       Finished 5.40 ps  |  System volume =17.2100 nm^3 
+       Finished 5.60 ps  |  System volume =17.2100 nm^3 
+       Finished 5.80 ps  |  System volume =17.2100 nm^3 
+       Finished 6.00 ps  |  System volume =17.2100 nm^3 
+       Finished 6.20 ps  |  System volume =17.2100 nm^3 
+       Finished 6.40 ps  |  System volume =17.2100 nm^3 
+       Finished 6.60 ps  |  System volume =17.2100 nm^3 
+       Finished 6.80 ps  |  System volume =17.2100 nm^3 
+       Finished 7.00 ps  |  System volume =17.2100 nm^3 
+       Finished 7.20 ps  |  System volume =17.2100 nm^3 
+       Finished 7.40 ps  |  System volume =17.2100 nm^3 
+       Finished 7.60 ps  |  System volume =17.2100 nm^3 
+       Finished 7.80 ps  |  System volume =17.2100 nm^3 
+       Finished 8.00 ps  |  System volume =17.2100 nm^3 
+       Finished 8.20 ps  |  System volume =17.2100 nm^3 
+       Finished 8.40 ps  |  System volume =17.2100 nm^3 
+       Finished 8.60 ps  |  System volume =17.2100 nm^3 
+       Finished 8.80 ps  |  System volume =17.2100 nm^3 
+       Finished 9.00 ps  |  System volume =17.2100 nm^3 
+       Finished 9.20 ps  |  System volume =17.2100 nm^3 
+       Finished 9.40 ps  |  System volume =17.2100 nm^3 
+       Finished 9.60 ps  |  System volume =17.2100 nm^3 
+       Finished 9.80 ps  |  System volume =17.2100 nm^3 
+       Finished 10.00 ps  |  System volume =17.2100 nm^3 
+       Finished 10.20 ps  |  System volume =17.2100 nm^3 
+       Finished 10.40 ps  |  System volume =17.2100 nm^3 
+       Finished 10.60 ps  |  System volume =17.2100 nm^3 
+       Finished 10.80 ps  |  System volume =17.2100 nm^3 
+       Finished 11.00 ps  |  System volume =17.2100 nm^3 
+       Finished 11.20 ps  |  System volume =17.2100 nm^3 
+       Finished 11.40 ps  |  System volume =17.2100 nm^3 
+       Finished 11.60 ps  |  System volume =17.2100 nm^3 
+       Finished 11.80 ps  |  System volume =17.2100 nm^3 
+       Finished 12.00 ps  |  System volume =17.2100 nm^3 
+       Finished 12.20 ps  |  System volume =17.2100 nm^3 
+       Finished 12.40 ps  |  System volume =17.2100 nm^3 
+       Finished 12.60 ps  |  System volume =17.2100 nm^3 
+       Finished 12.80 ps  |  System volume =17.2100 nm^3 
+       Finished 13.00 ps  |  System volume =17.2100 nm^3 
+       Finished 13.20 ps  |  System volume =17.2100 nm^3 
+       Finished 13.40 ps  |  System volume =17.2100 nm^3 
+       Finished 13.60 ps  |  System volume =17.2100 nm^3 
+       Finished 13.80 ps  |  System volume =17.2100 nm^3 
+       Finished 14.00 ps  |  System volume =17.2100 nm^3 
+       Finished 14.20 ps  |  System volume =17.2100 nm^3 
+       Finished 14.40 ps  |  System volume =17.2100 nm^3 
+       Finished 14.60 ps  |  System volume =17.2100 nm^3 
+       Finished 14.80 ps  |  System volume =17.2100 nm^3 
+       Finished 15.00 ps  |  System volume =17.2100 nm^3 
+       Finished 15.20 ps  |  System volume =17.2100 nm^3 
+       Finished 15.40 ps  |  System volume =17.2100 nm^3 
+       Finished 15.60 ps  |  System volume =17.2100 nm^3 
+       Finished 15.80 ps  |  System volume =17.2100 nm^3 
+       Finished 16.00 ps  |  System volume =17.2100 nm^3 
+       Finished 16.20 ps  |  System volume =17.2100 nm^3 
+       Finished 16.40 ps  |  System volume =17.2100 nm^3 
+       Finished 16.60 ps  |  System volume =17.2100 nm^3 
+       Finished 16.80 ps  |  System volume =17.2100 nm^3 
+       Finished 17.00 ps  |  System volume =17.2100 nm^3 
+       Finished 17.20 ps  |  System volume =17.2100 nm^3 
+       Finished 17.40 ps  |  System volume =17.2100 nm^3 
+       Finished 17.60 ps  |  System volume =17.2100 nm^3 
+       Finished 17.80 ps  |  System volume =17.2100 nm^3 
+       Finished 18.00 ps  |  System volume =17.2100 nm^3 
+       Finished 18.20 ps  |  System volume =17.2100 nm^3 
+       Finished 18.40 ps  |  System volume =17.2100 nm^3 
+       Finished 18.60 ps  |  System volume =17.2100 nm^3 
+       Finished 18.80 ps  |  System volume =17.2100 nm^3 
+       Finished 19.00 ps  |  System volume =17.2100 nm^3 
+       Finished 19.20 ps  |  System volume =17.2100 nm^3 
+       Finished 19.40 ps  |  System volume =17.2100 nm^3 
+       Finished 19.60 ps  |  System volume =17.2100 nm^3 
+       Finished 19.80 ps  |  System volume =17.2100 nm^3 
+       Finished 20.00 ps  |  System volume =17.2100 nm^3 
+   Finished simulation...
+
+
+------------------------------------------------------------------------------------------
+
+Aligning trajectories...
+npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_production/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_production.xtc
+Aligned minimum files can be found under:
+   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_min_heat_equil
+Aligned trajectories for heating can be found under:
+   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_min_heat_equil
+Aligned trajectories for equilibration can be found under:
+   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_min_heat_equil
+Aligned trajectories for production can be found under:
+   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_production
+
+
+Total time for openmm system preparation & simulation = 0.23 min ...
+
+==========================================================================================
+

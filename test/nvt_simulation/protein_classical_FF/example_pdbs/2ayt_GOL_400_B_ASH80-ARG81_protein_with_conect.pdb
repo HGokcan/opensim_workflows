@@ -1,0 +1,100 @@
+ATOM      1  C   ACE B  79      91.812  52.612  24.805  1.00  0.00           C  
+ATOM      2  O   ACE B  79      91.429  51.511  24.461  1.00  0.00           O  
+ATOM      3  CH3 ACE B  79      92.624  53.452  23.884  1.00  0.00           C  
+ATOM      4  H1  ACE B  79      92.797  52.924  22.949  0.00  0.00           H  
+ATOM      5  H2  ACE B  79      92.111  54.385  23.659  0.00  0.00           H  
+ATOM      6  H3  ACE B  79      93.591  53.688  24.325  0.00  0.00           H  
+ATOM      7  N   ASH B  80      91.516  53.128  26.034  1.00 43.42           N  
+ATOM      8  CA  ASH B  80      90.879  52.254  26.963  1.00 46.69           C  
+ATOM      9  C   ASH B  80      89.828  53.010  27.776  1.00 43.63           C  
+ATOM     10  O   ASH B  80      89.178  52.442  28.627  1.00 43.87           O  
+ATOM     11  CB  ASH B  80      91.913  51.610  27.900  1.00 49.42           C  
+ATOM     12  CG  ASH B  80      92.574  52.548  28.858  1.00 51.44           C  
+ATOM     13  OD1 ASH B  80      92.026  53.543  29.267  1.00 56.07           O  
+ATOM     14  OD2 ASH B  80      93.808  52.205  29.282  1.00 59.17           O  
+ATOM     15  H   ASH B  80      92.035  53.910  26.444  0.00  0.00           H  
+ATOM     16  HA  ASH B  80      90.360  51.480  26.374  0.00  0.00           H  
+ATOM     17  HB2 ASH B  80      91.434  50.812  28.475  0.00  0.00           H  
+ATOM     18  HB3 ASH B  80      92.693  51.140  27.294  0.00  0.00           H  
+ATOM     19  HD2 ASH B  80      94.023  52.872  29.972  0.00  0.00           H  
+ATOM     20  N   ARG B  81      89.677  54.345  27.488  1.00 43.59           N  
+ATOM     21  CA  ARG B  81      88.686  55.154  28.149  1.00 44.36           C  
+ATOM     22  C   ARG B  81      87.969  55.975  27.084  1.00 42.21           C  
+ATOM     23  O   ARG B  81      88.654  56.463  26.209  1.00 39.76           O  
+ATOM     24  CB  ARG B  81      89.319  56.143  29.138  1.00 44.06           C  
+ATOM     25  CG  ARG B  81      89.974  55.445  30.319  1.00 45.83           C  
+ATOM     26  CD  ARG B  81      90.719  56.427  31.204  1.00 47.11           C  
+ATOM     27  NE  ARG B  81      91.306  55.798  32.372  1.00 49.05           N  
+ATOM     28  CZ  ARG B  81      90.444  55.341  33.387  1.00 48.41           C  
+ATOM     29  NH1 ARG B  81      89.223  55.989  33.595  1.00 45.45           N1+
+ATOM     30  NH2 ARG B  81      90.800  54.240  34.168  1.00 52.18           N  
+ATOM     31  H   ARG B  81      89.994  54.748  26.589  0.00  0.00           H  
+ATOM     32  HA  ARG B  81      87.979  54.481  28.655  0.00  0.00           H  
+ATOM     33  HB2 ARG B  81      90.062  56.736  28.594  0.00  0.00           H  
+ATOM     34  HB3 ARG B  81      88.561  56.853  29.488  0.00  0.00           H  
+ATOM     35  HG2 ARG B  81      89.224  54.905  30.908  0.00  0.00           H  
+ATOM     36  HG3 ARG B  81      90.657  54.670  29.955  0.00  0.00           H  
+ATOM     37  HD2 ARG B  81      91.496  56.931  30.624  0.00  0.00           H  
+ATOM     38  HD3 ARG B  81      90.044  57.221  31.538  0.00  0.00           H  
+ATOM     39  HE  ARG B  81      92.055  55.165  32.080  0.00  0.00           H  
+ATOM     40 HH11 ARG B  81      89.225  56.996  33.583  0.00  0.00           H  
+ATOM     41 HH12 ARG B  81      88.667  55.685  34.377  0.00  0.00           H  
+ATOM     42 HH21 ARG B  81      91.778  54.105  34.363  0.00  0.00           H  
+ATOM     43 HH22 ARG B  81      90.285  54.101  35.021  0.00  0.00           H  
+TER   
+ATOM     44  N   NME B  82      86.621  56.152  27.154  1.00  0.00           N  
+ATOM     45  C   NME B  82      85.998  56.843  26.079  1.00  0.00           C  
+ATOM     46  H   NME B  82      86.035  55.602  27.790  0.00  0.00           H  
+ATOM     47  H1  NME B  82      86.764  57.264  25.426  0.00  0.00           H  
+ATOM     48  H2  NME B  82      85.379  56.164  25.492  0.00  0.00           H  
+ATOM     49  H3  NME B  82      85.379  57.657  26.455  0.00  0.00           H  
+CONECT    1    2    3    7
+CONECT    2    1
+CONECT    3    1    4    5    6
+CONECT    4    3
+CONECT    5    3
+CONECT    6    3
+CONECT    7    1    8   15
+CONECT    8    7   11   16    9
+CONECT    9    8   10   20
+CONECT   10    9
+CONECT   11    8   12   17   18
+CONECT   12   11   13   14
+CONECT   13   12
+CONECT   14   12   19
+CONECT   15    7
+CONECT   16    8
+CONECT   17   11
+CONECT   18   11
+CONECT   19   14
+CONECT   20    9   21   31
+CONECT   21   20   24   32   22
+CONECT   22   21   23   44
+CONECT   23   22
+CONECT   24   21   25   33   34
+CONECT   25   24   35   36   26
+CONECT   26   25   27   37   38
+CONECT   27   26   39   28
+CONECT   28   27   29   30
+CONECT   29   28   40   41
+CONECT   30   28   42   43
+CONECT   31   20
+CONECT   32   21
+CONECT   33   24
+CONECT   34   24
+CONECT   35   25
+CONECT   36   25
+CONECT   37   26
+CONECT   38   26
+CONECT   39   27
+CONECT   40   29
+CONECT   41   29
+CONECT   42   30
+CONECT   43   30
+CONECT   44   22   46   45
+CONECT   45   44   47   48   49
+CONECT   46   44
+CONECT   47   45
+CONECT   48   45
+CONECT   49   45
+END

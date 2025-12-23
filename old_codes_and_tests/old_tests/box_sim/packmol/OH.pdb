@@ -1,0 +1,5 @@
+HETATM    1  O   UNK     0       3.000   0.000   0.000  0.00  0.00           O1-
+HETATM    2  H   UNK     0       2.000   0.000   0.000  0.00  0.00           H  
+CONECT    1    2
+CONECT    2    1
+END

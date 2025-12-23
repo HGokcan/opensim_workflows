@@ -1,0 +1,30 @@
+#if you do not want it to be automatically defined
+#it can be cpu, or cuda, in macos I commented it to set to opencl
+#I tested with cpu on citadel and it worked too
+#device: 'cpu' 
+protonate: False #skip protonating protein since I have it already
+xtb: True
+explicit: False
+#max_attempt tells how many times we will try if fails, 2 is default, 
+#if a simulation doesnt finish in 2 attempts then there is a problem 
+max_attempt: 2 
+#this is in hartrees, it is converted to 
+#kJ/mol for openmm in the code later
+#we use it for minimization, by default maxiteration=1000
+mm_tolerance: 0.05 
+#5ps production, 1ps heating, 1ps equilibration
+nsteps: 10000 #md steps
+step_size: 0.0005 #md step size in picoseconds, we need to use smaller stepsize for ML or QM potentials
+temperature: 500 #in kelvin
+heat_steps: 2000
+restraint_force: 500
+eq_steps: 2000   
+report_interval: 1000 #md state report interval
+#this is the spring constant to apply HarmonicRestraintForce
+#we use this when we have protein-ligand and we want to
+#prevent the drift of the ligand
+drift_restraint: 0.2 
+report_heat: True #default is false, can be useful while generating conformers with aimnet
+report_equil: True #default is false, can be useful while generating conformers with aimnet
+writetrj: False
+h5file: 'PL_xtb_gfnff_harmonic_dict.h5'

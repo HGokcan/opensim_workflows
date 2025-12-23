@@ -1,0 +1,27 @@
+protonate: False #skip protonating protein since I have it already
+#protcharge:
+mlpot: True
+mlpot_name: "MACE-OFF23_small" 
+#aimnetsol: False
+explicit: False
+#max_attempt tells how many times we will try if fails, 2 is default, 
+#if a simulation doesnt finish in 2 attempts then there is a problem 
+max_attempt: 2 
+#this is in hartrees, it is converted to 
+#kJ/mol for openmm in the code later
+#we use it for minimization, by default maxiteration=1000
+mm_tolerance: 0.05 
+#5ps production, 1ps heating, 1ps equilibration
+nsteps: 10000 #md steps
+step_size: 0.0005 #md step size in picoseconds, we need to use smaller stepsize for ML or QM potentials
+temperature: 500 #in kelvin
+heat_steps: 2000
+restraint_force: 500
+eq_steps: 2000   
+report_interval: 1000 #md state report interval
+#this is the spring constant to apply HarmonicRestraintForce
+#we use this when we have protein-ligand and we want to
+#prevent the drift of the ligand
+drift_restraint: 0.2 
+#logfile: 'MACE-OFF23_small_MD.log'
+savedir: 'MACE-OFF23_small_MD'

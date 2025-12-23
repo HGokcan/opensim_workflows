@@ -1,0 +1,235 @@
+
+
+Input Details:
+
+pdbdir : /Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/npt_simulation/molecule_in_box_aimnet2
+in_pdb : ala_water_box.pdb
+protonate : False
+box_dimensions : [1.0, 1.0, 1.0]
+box_charge : 0
+box_edge : 0.2
+perform_sim : True
+mlpot : True
+mlpot_name : aimnet2
+theory : b973c
+mm_tolerance : 0.5
+nsteps : 1000
+step_size : 0.0005
+temperature : 300
+heat_steps : 200
+restraint_force : 500
+eq_steps : 200
+report_interval : 100
+pbc : True
+ensemble : npt
+reporter_type : charmm
+writetrj : True
+writetrj_pdb : True
+strip_waters : False
+report_heat : True
+report_equil : True
+savedir : ala_wat_npt_aimnet_b973c
+logfile : ala_wat_npt_aimnet_b973c.log
+maxattempt : 1
+
+
+==========================================================================================
+
+Input box dimension: [10.0, 10.0, 10.0]...
+  To make sure we do not have molecules at the edge
+  of the box, the edge value (2.0) is added.
+Final box dimensions: [12.0,12.0,12.0]
+
+
+
+Creating System for Simulation of ala_water_box...
+   Input has 202 atoms
+   Total charge of the system is 0.0
+   Using QM potential
+      with ML model aimnet2_b973c_0.jpt
+      simulation with PBC
+   Protein residues: ['ALA']
+   Ligand residues: []
+   Number of waters: 63
+   System has box
+     Box vector a: Vec3(x=1.2, y=0, z=0)
+     Box vector b: Vec3(x=0, y=1.2, z=0)
+     Box vector c: Vec3(x=0, y=0, z=1.2)
+==========================================================================================
+
+Using Periodic Boundry Conditions
+
+
+Minimizing ...
+
+     Step 1.
+
+     Setting up simulation context. 
+     There is no CustomExternalForce
+     Applying restraint to heavy atoms
+       Restraint force constant k=10 kcal/(A**2 mol) 
+     Setting up positions to starting structure.
+     Setting up PBC for context.
+       Box Vectors: 
+          Vec3(x=1.2, y=0, z=0)
+          Vec3(x=0, y=1.2, z=0)
+          Vec3(x=0, y=0, z=1.2)
+
+
+     Start minimizing     |  System volume =1.7280 nm^3
+     Finished minimizing  |  System volume =1.7280 nm^3
+
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+     Step 2.
+
+     Removing previous CustomExternalForce
+     Applying restraint to protein backbone atoms
+       Restraint force constant k=10 kcal/(A**2 mol) 
+     Reinitialized context.
+
+
+
+     Start minimizing     |  System volume =1.7280 nm^3
+     Finished minimizing  |  System volume =1.7280 nm^3
+
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+     Step 3.
+
+     Removing previous CustomExternalForce
+     There is no CustomExternalForce
+     Reinitialized context.
+
+
+
+     Start minimizing     |  System volume =1.7280 nm^3
+     Finished minimizing  |  System volume =1.7280 nm^3
+
+
+
+------------------------------------------------------------------------------------------
+
+Warming up the system  with NVT ensemble...
+
+
+     Step 4.
+
+     There is no CustomExternalForce
+     Applying restraint to protein backbone atoms
+       Restraint force constant k=500.0 kcal/(A**2 mol) 
+     Reinitialized context.
+
+     Start heating...
+
+     ( 0 ) Simulation Temperature (K) =  0.0    |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 1 ) Simulation Temperature (K) =  10.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 2 ) Simulation Temperature (K) =  20.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 3 ) Simulation Temperature (K) =  30.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 4 ) Simulation Temperature (K) =  40.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 5 ) Simulation Temperature (K) =  50.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 6 ) Simulation Temperature (K) =  60.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 7 ) Simulation Temperature (K) =  70.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 8 ) Simulation Temperature (K) =  80.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     ( 9 ) Simulation Temperature (K) =  90.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (10 ) Simulation Temperature (K) = 100.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (11 ) Simulation Temperature (K) = 110.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (12 ) Simulation Temperature (K) = 120.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (13 ) Simulation Temperature (K) = 130.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (14 ) Simulation Temperature (K) = 140.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (15 ) Simulation Temperature (K) = 150.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (16 ) Simulation Temperature (K) = 160.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (17 ) Simulation Temperature (K) = 170.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (18 ) Simulation Temperature (K) = 180.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (19 ) Simulation Temperature (K) = 190.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (20 ) Simulation Temperature (K) = 200.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (21 ) Simulation Temperature (K) = 210.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (22 ) Simulation Temperature (K) = 220.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (23 ) Simulation Temperature (K) = 230.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (24 ) Simulation Temperature (K) = 240.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (25 ) Simulation Temperature (K) = 250.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (26 ) Simulation Temperature (K) = 260.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (27 ) Simulation Temperature (K) = 270.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (28 ) Simulation Temperature (K) = 280.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (29 ) Simulation Temperature (K) = 290.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+     (30 ) Simulation Temperature (K) = 300.0   |  Nsteps = 6  |  Volume =1.7280 nm^3 
+
+
+     Total number of heat steps requested is 200
+     Heating is performed in 200 steps
+
+
+
+------------------------------------------------------------------------------------------
+
+Equilibrating  with NPT ensemble...
+
+
+     Step 5.
+
+     Using MonteCarloBarostat at 1bar & T=300.0. 
+     Using last CustomExternalForce
+     Reinitialized context.
+
+     Start equilibrating 
+
+     ( 0 ) Restraint constant = 500.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 1 ) Restraint constant = 450.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 2 ) Restraint constant = 400.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 3 ) Restraint constant = 350.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 4 ) Restraint constant = 300.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 5 ) Restraint constant = 250.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 6 ) Restraint constant = 200.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 7 ) Restraint constant = 150.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 8 ) Restraint constant = 100.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     ( 9 ) Restraint constant =  50.0  kcal/(A**2 mol)  |  Nsteps = 18  |  Volume =1.7280 nm^3 
+     (10 ) Restraint constant =  0.0   kcal/(A**2 mol)  |  Nsteps = 36  |  Volume =1.7280 nm^3 
+
+
+     Total number of equilibration steps requested is 200
+     Equilibration is performed in 216 steps
+
+
+
+------------------------------------------------------------------------------------------
+
+Production (NPT)...
+
+
+     Step 6.
+
+     Removing previous CustomExternalForce
+     There is no CustomExternalForce
+     Start simulation with 1000 steps ...
+
+       Finished 0.05 ps  |  System volume =1.7280 nm^3 
+       Finished 0.10 ps  |  System volume =1.7280 nm^3 
+       Finished 0.15 ps  |  System volume =1.7280 nm^3 
+       Finished 0.20 ps  |  System volume =1.7280 nm^3 
+       Finished 0.25 ps  |  System volume =1.7280 nm^3 
+       Finished 0.30 ps  |  System volume =1.7280 nm^3 
+       Finished 0.35 ps  |  System volume =1.7280 nm^3 
+       Finished 0.40 ps  |  System volume =1.7280 nm^3 
+       Finished 0.45 ps  |  System volume =1.7280 nm^3 
+       Finished 0.50 ps  |  System volume =1.7280 nm^3 
+   Finished simulation...
+
+
+------------------------------------------------------------------------------------------
+
+Aligning trajectories...
+ala_wat_npt_aimnet_b973c/ala_water_box_production/ala_water_box_production.dcd
+Aligned minimum files can be found under:
+   ala_wat_npt_aimnet_b973c/ala_water_box_min_heat_equil
+Aligned trajectories for heating can be found under:
+   ala_wat_npt_aimnet_b973c/ala_water_box_min_heat_equil
+Aligned trajectories for equilibration can be found under:
+   ala_wat_npt_aimnet_b973c/ala_water_box_min_heat_equil
+Aligned trajectories for production can be found under:
+   ala_wat_npt_aimnet_b973c/ala_water_box_production
+
+
+Total time for openmm system preparation & simulation = 4.76 min ...
+
+==========================================================================================
+

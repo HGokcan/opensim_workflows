@@ -1,0 +1,33 @@
+box_sim: True
+build_box: False #we already have box
+box_input: "waterbox.sdf"
+box_charge: 0
+box_length: 10.0 #orthogonal cubic box length in nm, 
+#I prepared my own box so I know the length
+#check packmol directory, I run packmol < water.inp to generate waterbox.pdb 
+###################################################
+#simulation related part
+#
+mlpot: True
+explicit: False
+ensemble: 'nvt' #constant volume simulation
+#max_attempt tells how many times we will try if fails, 2 is default, 
+#if a simulation doesnt finish in 2 attempts then there is a problem 
+max_attempt: 1 
+#this is in hartrees, it is converted to 
+#kJ/mol for openmm in the code later
+#we use it for minimization, by default maxiteration=10000 for box
+mm_tolerance: 0.5 
+#5ps production, 1ps heating, 1ps equilibration
+nsteps: 1000 #0 #md steps
+step_size: 0.0005 #md step size in picoseconds, we need to use smaller stepsize for ML or QM potentials
+temperature: 300 #in kelvin
+heat_steps: 200 #0
+restraint_force: 500
+eq_steps: 200 #0   
+report_interval: 100 #0 #md state report interval
+report_heat: False #default is false, can be useful while generating conformers with aimnet
+report_equil: False #default is false, can be useful while generating conformers with aimnet
+#outputs
+#logfile: 'water_box_from_file_nvt_MD.log'
+savedir: 'water_box_from_file_nvt_MD'

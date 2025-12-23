@@ -1,0 +1,45 @@
+pdbdir: '/Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/build_box/'
+#if you want to protonate with pkaani, set to True
+protonate: False
+perform_sim: False 
+#-------------------------------------------
+# LETS BUILD A BOX OF MIXTURE
+#
+build_box: True
+box_molecules: ['methylamine.pdb','ethanol.pdb']
+box_addH2mols: False # this can be turned to true if smiles are given. not tested yet
+box_pack_tolerance: 2.0 # this is min distance between molecule in angstrom
+box_output_file: 'methylamine_ethanol_box.pdb'
+# this should be given, it will be used as residue names, 
+#which will then be used to compute total charge
+box_molnames: ['NME','ETO'] 
+box_edge: 0.2 #this is the buffer region to add to total box length in nm
+box_mol_charges: [0,0] #charges of each molecule respectively 
+box_save_all: False # sometimes we want to keep intermediate files, if so set it to True
+#there are different ways on how we can build a box
+# 1.  if we have a designated density and number of each molecule
+#     the box length isnt required and it is computed using density and total mass
+#     this option can be useful if we want to have single molecule at the center and 
+#     solvate surrounding
+# 2.  if we have a designated density and length of the box
+#     number of molecules isnt needed to be given. But in this case
+#     the ratios must be provided because we will use them to predict a min required mass
+#     we will use density,mass,ratios and volume of the box to compute number of compounds
+# 3.  you do not give a density and directly request with nmols and box_dimensions
+#     I observed that I managed to generate better (more uniform) boxes with this option
+#     you can always set 
+#         perform_sim: False
+#     and try the best combination of nmols and box_dimensions
+#     which is what I did
+#     after I made sure that I have a nice box 
+#     I set perform_sim: True to build and simulate 
+# for this test I chose the 3rd option
+box_dimensions: [2.0,2.0,2.0] # length in nm
+#number of each molecule.
+#for example if left box_dimension=[] 
+#and define nmols as [1,63], it should put alanine at the center
+#then pack water around
+box_nmols: [20,80] 
+#box_density: 1000 #  it should be in k/m3, value I gave corresponds to 1 g/cm3
+#box_mol_ratio: [] # ratio of each molecule it should be between (0,1]
+#-------------------------------------------

@@ -1,0 +1,14 @@
+filetype pdb
+output rectangle_box.pdb
+tolerance 2.0
+structure oh.pdb
+  number 1
+  fixed 0. 0. 0. 0. 0. 0.
+  centerofmass 
+end structure
+structure water.pdb
+  number 400
+  inside box 0. 0. 0. 20. 20. 40.
+end structure
+
+

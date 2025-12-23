@@ -1,0 +1,240 @@
+
+
+Input Details:
+
+pdbdir : /Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/implicit_solvent/aimnet2_cpcm
+protonate : False
+mlpot : True
+mlpot_name : aimnet2
+theory : b973c
+aimnetsol : True
+drift_restraint : 0.2
+explicit : False
+max_attempt : 1
+mm_tolerance : 0.05
+nsteps : 10000
+step_size : 0.0005
+temperature : 500
+heat_steps : 2000
+restraint_force : 500
+eq_steps : 2000
+report_interval : 1000
+pbc : False
+reporter_type : charmm
+writetrj : True
+writetrj_pdb : True
+strip_waters : False
+report_heat : True
+report_equil : True
+savedir : aimnet_cpcm_PL_complex
+logfile : aimnet_cpcm_PL_complex.log
+
+
+==========================================================================================
+
+
+
+Creating System for Simulation of 6ser_PEG_302_A_VAL189_protein...
+   Input has 28 atoms
+     Protein charge = 0 & ligand charge = 0
+   Complex has 45 atoms
+   Total charge of the system is 0
+   Using QM potential
+      with aimnet2 cpcm model b973c_cpcm_0.jpt
+   Protein residues: ['ACE', 'VAL', 'NME']
+   Ligand residues: ['UNK']
+   Imposing a single harmonic restraint between the
+    centroids (mass-weighted average) of protein and ligand atoms
+    k=0.2 kcal/(A**2 mol)
+==========================================================================================
+
+No Periodic Boundry Conditions
+
+
+Minimizing ...
+
+     Step 1.
+
+     Setting up simulation context. 
+     There is no CustomExternalForce
+     Applying restraint to heavy atoms
+       Restraint force constant k=10 kcal/(A**2 mol) 
+     Setting up positions to starting structure.
+
+
+     Start minimizing     |  System volume =8.0000 nm^3
+     Finished minimizing  |  System volume =8.0000 nm^3
+
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+     Step 2.
+
+     Removing previous CustomExternalForce
+     Applying restraint to protein backbone atoms
+       Restraint force constant k=10 kcal/(A**2 mol) 
+     Reinitialized context.
+
+
+
+     Start minimizing     |  System volume =8.0000 nm^3
+     Finished minimizing  |  System volume =8.0000 nm^3
+
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+     Step 3.
+
+     Removing previous CustomExternalForce
+     There is no CustomExternalForce
+     Reinitialized context.
+
+
+
+     Start minimizing     |  System volume =8.0000 nm^3
+     Finished minimizing  |  System volume =8.0000 nm^3
+
+
+
+------------------------------------------------------------------------------------------
+
+Warming up the system ...
+
+
+     Step 4.
+
+     There is no CustomExternalForce
+     Applying restraint to protein backbone atoms
+       Restraint force constant k=500.0 kcal/(A**2 mol) 
+     Reinitialized context.
+
+     Start heating...
+
+     ( 0 ) Simulation Temperature (K) =  0.0    |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 1 ) Simulation Temperature (K) =  10.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 2 ) Simulation Temperature (K) =  20.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 3 ) Simulation Temperature (K) =  30.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 4 ) Simulation Temperature (K) =  40.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 5 ) Simulation Temperature (K) =  50.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 6 ) Simulation Temperature (K) =  60.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 7 ) Simulation Temperature (K) =  70.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 8 ) Simulation Temperature (K) =  80.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     ( 9 ) Simulation Temperature (K) =  90.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (10 ) Simulation Temperature (K) = 100.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (11 ) Simulation Temperature (K) = 110.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (12 ) Simulation Temperature (K) = 120.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (13 ) Simulation Temperature (K) = 130.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (14 ) Simulation Temperature (K) = 140.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (15 ) Simulation Temperature (K) = 150.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (16 ) Simulation Temperature (K) = 160.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (17 ) Simulation Temperature (K) = 170.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (18 ) Simulation Temperature (K) = 180.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (19 ) Simulation Temperature (K) = 190.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (20 ) Simulation Temperature (K) = 200.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (21 ) Simulation Temperature (K) = 210.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (22 ) Simulation Temperature (K) = 220.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (23 ) Simulation Temperature (K) = 230.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (24 ) Simulation Temperature (K) = 240.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (25 ) Simulation Temperature (K) = 250.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (26 ) Simulation Temperature (K) = 260.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (27 ) Simulation Temperature (K) = 270.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (28 ) Simulation Temperature (K) = 280.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (29 ) Simulation Temperature (K) = 290.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (30 ) Simulation Temperature (K) = 300.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (31 ) Simulation Temperature (K) = 310.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (32 ) Simulation Temperature (K) = 320.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (33 ) Simulation Temperature (K) = 330.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (34 ) Simulation Temperature (K) = 340.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (35 ) Simulation Temperature (K) = 350.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (36 ) Simulation Temperature (K) = 360.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (37 ) Simulation Temperature (K) = 370.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (38 ) Simulation Temperature (K) = 380.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (39 ) Simulation Temperature (K) = 390.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (40 ) Simulation Temperature (K) = 400.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (41 ) Simulation Temperature (K) = 410.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (42 ) Simulation Temperature (K) = 420.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (43 ) Simulation Temperature (K) = 430.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (44 ) Simulation Temperature (K) = 440.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (45 ) Simulation Temperature (K) = 450.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (46 ) Simulation Temperature (K) = 460.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (47 ) Simulation Temperature (K) = 470.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (48 ) Simulation Temperature (K) = 480.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (49 ) Simulation Temperature (K) = 490.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+     (50 ) Simulation Temperature (K) = 500.0   |  Nsteps = 39  |  Volume =8.0000 nm^3 
+
+
+     Total number of heat steps requested is 2000
+     Heating is performed in 2000 steps
+
+
+
+------------------------------------------------------------------------------------------
+
+Equilibrating ...
+
+
+     Step 5.
+
+     Using last CustomExternalForce
+     Reinitialized context.
+
+     Start equilibrating 
+
+     ( 0 ) Restraint constant = 500.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 1 ) Restraint constant = 450.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 2 ) Restraint constant = 400.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 3 ) Restraint constant = 350.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 4 ) Restraint constant = 300.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 5 ) Restraint constant = 250.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 6 ) Restraint constant = 200.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 7 ) Restraint constant = 150.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 8 ) Restraint constant = 100.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     ( 9 ) Restraint constant =  50.0  kcal/(A**2 mol)  |  Nsteps = 181  |  Volume =8.0000 nm^3 
+     (10 ) Restraint constant =  0.0   kcal/(A**2 mol)  |  Nsteps = 362  |  Volume =8.0000 nm^3 
+
+
+     Total number of equilibration steps requested is 2000
+     Equilibration is performed in 2172 steps
+
+
+
+------------------------------------------------------------------------------------------
+
+Production (NVT)...
+
+
+     Step 6.
+
+     Removing previous CustomExternalForce
+     There is no CustomExternalForce
+     Start simulation with 10000 steps ...
+
+       Finished 0.50 ps  |  System volume =8.0000 nm^3 
+       Finished 1.00 ps  |  System volume =8.0000 nm^3 
+       Finished 1.50 ps  |  System volume =8.0000 nm^3 
+       Finished 2.00 ps  |  System volume =8.0000 nm^3 
+       Finished 2.50 ps  |  System volume =8.0000 nm^3 
+       Finished 3.00 ps  |  System volume =8.0000 nm^3 
+       Finished 3.50 ps  |  System volume =8.0000 nm^3 
+       Finished 4.00 ps  |  System volume =8.0000 nm^3 
+       Finished 4.50 ps  |  System volume =8.0000 nm^3 
+       Finished 5.00 ps  |  System volume =8.0000 nm^3 
+   Finished simulation...
+
+
+------------------------------------------------------------------------------------------
+
+Aligning trajectories...
+aimnet_cpcm_PL_complex/6ser_PEG_302_A_VAL189_production/6ser_PEG_302_A_VAL189_production.dcd
+Aligned minimum files can be found under:
+   aimnet_cpcm_PL_complex/6ser_PEG_302_A_VAL189_min_heat_equil
+Aligned trajectories for heating can be found under:
+   aimnet_cpcm_PL_complex/6ser_PEG_302_A_VAL189_min_heat_equil
+Aligned trajectories for equilibration can be found under:
+   aimnet_cpcm_PL_complex/6ser_PEG_302_A_VAL189_min_heat_equil
+Aligned trajectories for production can be found under:
+   aimnet_cpcm_PL_complex/6ser_PEG_302_A_VAL189_production
+
+
+Total time for openmm system preparation & simulation = 6.51 min ...
+
+==========================================================================================
+

@@ -1,0 +1,45 @@
+box_sim: True
+build_box: True
+box_molecules: ['CCCCCC','CCO'] 
+#this should be given as dictionary
+#we will use keys to assign molecule name while 
+#building the box
+#then we will use these to count the number 
+#of entries of each and compute total charge 
+#use 3 letter for names of molecules
+#give for each smiles/box_pdbs
+box_mol_charges: {'HEX': 0, 'ETO': 0}  
+box_outsdf: "hex_eto_box.sdf"
+box_length: 2.0 #orthogonal cubic box length in nm
+box_density: 400.0 # kg/m^3, adjust your density yourself
+box_mol_ratio: [0.5,0.5] #ratios of each molecules in the box, dont need if we have 1 molecule
+box_save_all: True
+#
+###################################################
+#simulation related part
+#
+mlpot: True
+explicit: False
+ensemble: 'npt' #constant pressure simulation, we can do it because we will have box information
+#max_attempt tells how many times we will try if fails, 2 is default, 
+#if a simulation doesnt finish in 2 attempts then there is a problem 
+max_attempt: 1 
+#this is in hartrees, it is converted to 
+#kJ/mol for openmm in the code later
+#we use it for minimization, by default maxiteration=10000 for box
+mm_tolerance: 0.05 
+#5ps production, 1ps heating, 1ps equilibration
+nsteps: 10000 #md steps
+step_size: 0.0005 #md step size in picoseconds, we need to use smaller stepsize for ML or QM potentials
+temperature: 300 #in kelvin
+heat_steps: 2000
+restraint_force: 500
+eq_steps: 2000   
+report_interval: 1000 #md state report interval
+report_heat: True #default is false, can be useful while generating conformers with aimnet
+report_equil: True #default is false, can be useful while generating conformers with aimnet
+#outputs
+#writetrj: False
+#jsonfile: 'build_box_smiles_npt_MD.json'
+#logfile: 'build_box_smiles_npt_MD.log'
+savedir: 'build_box_smiles_npt_MD'
