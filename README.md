@@ -48,6 +48,10 @@ python -m opensim CONFIG.yaml
        ```python -m opensim config_implicit_gpu.yaml ```
 
 
+* If you have issues with urllib3, you can always ```run pip install urllib3 --upgrade```
+  It is used by torchani only the first time (for pkaani for protonation of proteins).
+  
+   
 ### Install individually
 ```bash
 conda create -n "openmm_sim" python=3.12
