@@ -8,7 +8,7 @@ from openbabel import pybel
 import sys,os
 import argparse
     
-from openmm_run.pdb_chg import get_pdb_chg
+from opensim.pdb_chg import get_pdb_chg
 
 """
 	PERSONAL USE ONLY!!!

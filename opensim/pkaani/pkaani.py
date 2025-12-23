@@ -7,8 +7,8 @@ import numpy as np
 import csv
 import joblib 
 
-from openmm_run.pkaani.ani_descriptors import pdb_arrays,get_titratable,get_indices,get_desc_arrays
-from openmm_run.pkaani.ase_io_proteindatabank_mod import read_proteindatabank
+from opensim.pkaani.ani_descriptors import pdb_arrays,get_titratable,get_indices,get_desc_arrays
+from opensim.pkaani.ase_io_proteindatabank_mod import read_proteindatabank
 
 
 

@@ -9,7 +9,7 @@ from openmmforcefields.generators import SystemGenerator
 
 import os,sys
 import numpy as np
-from openmm_run.get_aimnet_charges import get_aimnet_charges
+from opensim.get_aimnet_charges import get_aimnet_charges
 
      
        

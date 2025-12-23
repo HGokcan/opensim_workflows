@@ -4,12 +4,12 @@ import yaml
 import numpy as np
 import glob
 
-from openmm_run.mm_platform import get_platform
+from opensim.mm_platform import get_platform
 
 
-#from openmm_run.prep_complex import get_system
-#from openmm_run.perform_md import perform_md
-#from openmm_run.utilities import generate_random_string
+#from opensim.prep_complex import get_system
+#from opensim.perform_md import perform_md
+#from opensim.utilities import generate_random_string
 
 import warnings
 warnings.filterwarnings("ignore")
@@ -519,7 +519,7 @@ class md_tool:
       
       if(self.settings.build_box): 
          if(self.settings.build_box):
-            from openmm_run.build_box import build_box
+            from opensim.build_box import build_box
             builder=build_box(molecules=self.settings.box_molecules,
                               inputdir=self.settings.pdbdir,
                               add_hydrogen=self.settings.box_addH2mols,
@@ -546,17 +546,17 @@ class md_tool:
       
       
       if(self.settings.perform_simulation) :   
-         from openmm_run.simulation import simulation
+         from opensim.simulation import simulation
          simulator=simulation(self.settings)
          simulator.run()
          
          """        
          if not self.settings.box_sim :
-            from openmm_run.bio_sim import bio_simulation
+            from opensim.bio_sim import bio_simulation
             simulator=bio_simulation(self.settings)
             simulator.run() 
          else:
-            from openmm_run.box_sim import box_simulation
+            from opensim.box_sim import box_simulation
             simulator=box_simulation(self.settings)
             simulator.run()
          """             

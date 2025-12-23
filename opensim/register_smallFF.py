@@ -6,7 +6,7 @@ from openff.toolkit.topology import Molecule, Topology
 
 import numpy as np
 
-from openmm_run.get_aimnet_charges import get_aimnet_charges
+from opensim.get_aimnet_charges import get_aimnet_charges
 
 
 def ff_options(force_field):

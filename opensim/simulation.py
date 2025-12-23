@@ -9,9 +9,9 @@ warnings.filterwarnings("ignore")
 import timeit
 from datetime import datetime
 
-from openmm_run.prep_complex import get_system
-from openmm_run.perform_md import perform_md
-from openmm_run.utilities import generate_random_string
+from opensim.prep_complex import get_system
+from opensim.perform_md import perform_md
+from opensim.utilities import generate_random_string
 
 
 class simulation():
@@ -58,7 +58,7 @@ class simulation():
          print(f'Final box dimensions: [{self.box_a},{self.box_b},{self.box_c}]\n', file=sys.stdout , flush=True)
                
   def prepper(self):
-      from openmm_run.protonate_pdb import protonate_pdb
+      from opensim.protonate_pdb import protonate_pdb
       start = timeit.default_timer()
       print('Preparing Protein(s) ...', file=sys.stdout , flush=True)
       protme=protonate_pdb(self.settings.pdblist)   
@@ -200,13 +200,13 @@ class simulation():
          
          if(self.settings.h5file is not None):
             import h5py
-            from openmm_run.utilities import nested_dict_to_h5
+            from opensim.utilities import nested_dict_to_h5
             with h5py.File(self.settings.h5file, 'w') as h5file:
                  nested_dict_to_h5(h5file,'', conformer_dict)
                
             myout=self.settings.h5file
          else:   
-            from openmm_run.utilities import write_json
+            from opensim.utilities import write_json
             write_json(self.settings.jsonfile,conformer_dict)
             myout=self.settings.jsonfile
             

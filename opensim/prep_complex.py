@@ -103,7 +103,7 @@ class get_system:
        if(not self.mlpot and not self.xtb): 
           
           if(self.ligand is not None):
-             from openmm_run.register_smallFF import  get_small_ff   
+             from opensim.register_smallFF import  get_small_ff   
           
              chg_details=[self.chg_method,self.fmax,self.frms]
 
@@ -121,7 +121,7 @@ class get_system:
          
          if(self.mlpot_name=="aimnet2"):
             from openmmml.mlpotential import MLPotential, MLPotentialImpl, MLPotentialImplFactory 
-            from openmm_run.aimnet2_potential import AIMNet2PotentialImplFactory
+            from opensim.aimnet2_potential import AIMNet2PotentialImplFactory
             MLPotential.registerImplFactory('aimnet2', AIMNet2PotentialImplFactory())
             self.forcefield= MLPotential('aimnet2', 
                                           modelPath=self.modelpath,

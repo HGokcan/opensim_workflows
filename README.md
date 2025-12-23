@@ -31,6 +31,8 @@ python -m opensim CONFIG.yaml
 * Install: Please check the cuda version in the yaml file and adjust to your system
   
     ```mamba env create -f sim_env_gpu.yaml```
+    
+    ```conda activate opensim```
   
     ```export PYTHONPATH=PATH_TO_PACKAGE/opensim```
   

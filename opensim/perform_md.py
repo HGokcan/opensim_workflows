@@ -16,7 +16,7 @@ from openmm.app import Modeller
 from openmm.openmm import CustomExternalForce
 
 
-from openmm_run.mm_platform import get_platform
+from opensim.mm_platform import get_platform
 
 
 
@@ -791,7 +791,7 @@ class perform_md():
                        image=True,
                        save_pdb=True):                                          
                                            
-        from openmm_run.utilities import align_trajectory
+        from opensim.utilities import align_trajectory
         
         out_pdbs=[]
         out_trajs=[]

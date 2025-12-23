@@ -4,8 +4,8 @@ import subprocess as sp
 import shutil
 
 
-from openmm_run.pkaani.pkaani import calculate_pka
-from openmm_run.pkaani.prep_pdb import prep_pdb
+from opensim.pkaani.pkaani import calculate_pka
+from opensim.pkaani.prep_pdb import prep_pdb
 
 
 class protonate_pdb:
