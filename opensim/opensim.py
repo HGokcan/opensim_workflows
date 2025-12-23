@@ -179,6 +179,12 @@ class calculation_settings():
                       #self.pdblist.append(os.path.join(self.pdbdir,f)) 
                       self.pdblist.append(f)
            
+          if(len(self.pdblist)==0): 
+               print("ERROR: No PDB file is found in the given path(pdbdir).",file=sys.stdout , flush=True)
+               print("       Check your input.",file=sys.stdout , flush=True)
+               sys.exit(-1)
+               
+               
           if('ligand' in config.keys()): 
              self.ligsdf=config['ligand']
              self.liglist.append(self.ligsdf)
