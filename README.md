@@ -1,5 +1,5 @@
-# simulate with openmm
-Automated simulation using openmm. 
+# Simulations with opensim
+Check out the [opensim documentation](./opensim_documentation.ipynb) for details. 
 
 #### RUN 
 ```bash
