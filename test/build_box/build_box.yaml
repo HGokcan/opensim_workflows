@@ -1,7 +1,8 @@
-pdbdir: '/Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/build_box/'
+pdbdir: "/Users/gokcan/Documents/GitRepos/opensim_workflows/test/build_box"
 #if you want to protonate with pkaani, set to True
 protonate: False
 perform_sim: False 
+protein_sim: False
 #-------------------------------------------
 # LETS BUILD A BOX OF MIXTURE
 #
