@@ -2,9 +2,11 @@
 
 Input Details:
 
-pdbdir : /Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/npt_simulation/protein_ligand_complex_classical_FF/
+pdbdir : /Users/gokcan/Documents/GitRepos/opensim_workflows/test/npt_simulation/protein_ligand_complex_classical_FF
 protein_force_field : amber14/protein.ff14SB.xml
 protonate : False
+protein_sim : True
+perform_sim : True
 chg_method : aimnet
 fmax : 0.3
 frms : 0.2
@@ -28,6 +30,8 @@ ionic_strength : 0.15
 ion_positive : Na+
 ion_negative : Cl-
 reporter_type : charmm
+writetrj : True
+writetrj_pdb : False
 strip_waters : False
 report_heat : True
 report_equil : True
@@ -43,8 +47,9 @@ Creating System for Simulation of 2ayt_GOL_400_B_ASH80-ARG81_protein...
    Input has 49 atoms
      Protein charge = 1 & ligand charge = 0
    Complex has 63 atoms
-   Computing AIMNet2 charges for /Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/npt_simulation/protein_ligand_complex_classical_FF/2ayt_GOL_400_B_ASH80-ARG81_ligand.sdf
-     Finished batch optimization for 1 molecules of 14 atoms at 20:58:53.
+   Computing AIMNet2 charges for /Users/gokcan/Documents/GitRepos/opensim_workflows/test/npt_simulation/protein_ligand_complex_classical_FF/2ayt_GOL_400_B_ASH80-ARG81_ligand.sdf
+     Finished batch optimization for 1 molecules of 14 atoms at 03:22:19.
+   Total charge of the system is 1
    Adding solvent...
      Solvated system has 1182 atoms
    Explicit solvent
@@ -333,7 +338,7 @@ Aligned trajectories for production can be found under:
    npt_classical_epxlicit_PL_complex/2ayt_GOL_400_B_ASH80-ARG81_production
 
 
-Total time for openmm system preparation & simulation = 0.40 min ...
+Total time for openmm system preparation & simulation = 1.49 min ...
 
 ==========================================================================================
 

@@ -2,9 +2,11 @@
 
 Input Details:
 
-pdbdir : /Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/npt_simulation/protein_classical_FF/dont_perform_protonation/
+pdbdir : /Users/gokcan/Documents/GitRepos/opensim_workflows/test/npt_simulation/protein_classical_FF/dont_perform_protonation
 protein_force_field : amber14/protein.ff14SB.xml
 protonate : False
+protein_sim : True
+perform_sim : True
 nsteps : 10000
 step_size : 0.002
 temperature : 300
@@ -23,7 +25,7 @@ ion_positive : Na+
 ion_negative : Cl-
 reporter_type : gromacs
 writetrj : True
-writetrj_pdb : True
+writetrj_pdb : False
 strip_waters : False
 report_heat : True
 report_equil : True
@@ -312,18 +314,18 @@ Production (NPT)...
 ------------------------------------------------------------------------------------------
 
 Aligning trajectories...
-npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_production/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_production.xtc
+npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conect_production/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conect_production.xtc
 Aligned minimum files can be found under:
-   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_min_heat_equil
+   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conect_min_heat_equil
 Aligned trajectories for heating can be found under:
-   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_min_heat_equil
+   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conect_min_heat_equil
 Aligned trajectories for equilibration can be found under:
-   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_min_heat_equil
+   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conect_min_heat_equil
 Aligned trajectories for production can be found under:
-   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conec_production
+   npt_classical_epxlicit_no_protonation/2ayt_GOL_400_B_ASH80-ARG81_protein_with_conect_production
 
 
-Total time for openmm system preparation & simulation = 0.23 min ...
+Total time for openmm system preparation & simulation = 0.22 min ...
 
 ==========================================================================================
 

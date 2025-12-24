@@ -2,9 +2,11 @@
 
 Input Details:
 
-pdbdir : /Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/npt_simulation/protein_classical_FF/perform_protonation/
+pdbdir : /Users/gokcan/Documents/GitRepos/opensim_workflows/test/npt_simulation/protein_classical_FF/perform_protonation
 protein_force_field : amber14/protein.ff14SB.xml
 protonate : True
+protein_sim : True
+perform_sim : True
 nsteps : 1000
 step_size : 0.002
 temperature : 300
@@ -23,7 +25,7 @@ ion_positive : Na+
 ion_negative : Cl-
 reporter_type : charmm
 writetrj : True
-writetrj_pdb : True
+writetrj_pdb : False
 strip_waters : False
 report_heat : True
 report_equil : True
@@ -37,7 +39,7 @@ Preparing Protein(s) ...
 Preparing 1aa7A02 for pKa calculations
 Loading pKa-ANI Models...
 Loading ANI-2x...
-/Users/gokcan/opt/anaconda3/envs/openmm_sim/lib/python3.12/site-packages/torchani/resources/
+/Users/gokcan/opt/anaconda3/envs/opensim/lib/python3.12/site-packages/torchani/resources/
 Finished Loading.
 Calculating pKa for 1aa7A02.pdb
 
@@ -241,11 +243,11 @@ Aligned trajectories for production can be found under:
    npt_classical_epxlicit_protonate/1aa7A02_production
 
 
-Total time for openmm system preparation & simulation = 0.64 min ...
+Total time for openmm system preparation & simulation = 0.57 min ...
 
 ==========================================================================================
 
-Total time spent to protonate protein(s) = 0.26 min ...
+Total time spent to protonate protein(s) = 0.28 min ...
 
 Protonated protein PDB file can be found :
      npt_classical_epxlicit_protonate/1aa7A02_protonated.pdb

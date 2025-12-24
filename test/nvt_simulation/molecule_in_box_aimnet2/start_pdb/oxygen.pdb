@@ -1,0 +1,5 @@
+HETATM    1  O1  OXY     0       0.000   0.000  -0.501  0.00  0.00           O  
+HETATM    2  O2  OXY     0       0.000   0.000   0.501  0.00  0.00           O  
+CONECT    1    2
+CONECT    2    1
+END

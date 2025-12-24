@@ -14,11 +14,13 @@
 #protein: '1aa7A02.pdb'
 #if we want to give the directory where pdb file(s) are
 #this will allow us to get all pdb files under the directory
-pdbdir: '/Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/npt_simulation/protein_ligand_complex_classical_FF/'
+pdbdir: "/Users/gokcan/Documents/GitRepos/opensim_workflows/test/npt_simulation/protein_ligand_complex_classical_FF"
 protein_force_field: 'amber14/protein.ff14SB.xml'
 #if you want to protonate with pkaani, set to True
 protonate: False 
 #
+protein_sim: True
+perform_sim: True 
 #-------------------------------------------
 #LIGAND RELATED FIELDS
 #
@@ -104,10 +106,12 @@ ionic_strength: 0.15 #molar
 ion_positive: "Na+"
 ion_negative: "Cl-"
 #---- outputs
+reporter_type: 'charmm'
+writetrj: True # write out reporter type trajectory
+writetrj_pdb: False #write out pdb format in addition to reporter type trajectory
 strip_waters: False
 report_heat: True #default is false, can be useful while generating conformers with aimnet
 report_equil: True #default is false, can be useful while generating conformers with aimnet
-reporter_type: 'charmm'
 strip_waters: False
 report_heat: True #default is false, can be useful while generating conformers with aimnet
 report_equil: True #default is false, can be useful while generating conformers with aimnet

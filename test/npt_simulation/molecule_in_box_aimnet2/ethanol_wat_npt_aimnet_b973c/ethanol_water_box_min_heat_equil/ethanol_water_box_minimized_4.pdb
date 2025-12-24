@@ -1,0 +1,463 @@
+REMARK   1 CREATED WITH OPENMM 8.2, 2025-12-24
+CRYST1   11.000   11.000   11.000  90.00  90.00  90.00 P 1           1 
+HETATM    1  O   ETH A   1       5.351   3.553   3.599  1.00  0.00           O  
+HETATM    2  C1  ETH A   1       4.231   4.335   3.968  1.00  0.00           C  
+HETATM    3  C2  ETH A   1       4.311   4.518   5.444  1.00  0.00           C  
+HETATM    4  HA  ETH A   1       4.320   5.298   3.492  1.00  0.00           H  
+HETATM    5  HB  ETH A   1       3.305   3.866   3.655  1.00  0.00           H  
+HETATM    6  HD  ETH A   1       5.240   5.025   5.677  1.00  0.00           H  
+HETATM    7  HE  ETH A   1       4.342   3.554   5.917  1.00  0.00           H  
+HETATM    8  HC  ETH A   1       5.212   3.229   2.701  1.00  0.00           H  
+HETATM    9  HF  ETH A   1       3.463   5.066   5.806  1.00  0.00           H  
+TER      10      ETH A   1
+HETATM   11  O   WAT B   2       3.287   6.262  10.225  1.00  0.00           O  
+HETATM   12  H   WAT B   2       4.084   6.066   9.684  1.00  0.00           H  
+HETATM   13  H1  WAT B   2       3.380   7.203  10.474  1.00  0.00           H  
+TER      14      WAT B   2
+HETATM   15  O   WAT C   3       3.904   4.765   0.830  1.00  0.00           O  
+HETATM   16  H   WAT C   3       3.233   5.096   1.465  1.00  0.00           H  
+HETATM   17  H1  WAT C   3       4.332   5.569   0.515  1.00  0.00           H  
+TER      18      WAT C   3
+HETATM   19  O   WAT D   4       9.632   8.242   5.742  1.00  0.00           O  
+HETATM   20  H   WAT D   4       8.840   8.259   5.146  1.00  0.00           H  
+HETATM   21  H1  WAT D   4      10.308   7.838   5.191  1.00  0.00           H  
+TER      22      WAT D   4
+HETATM   23  O   WAT E   5       2.959   1.769   1.378  1.00  0.00           O  
+HETATM   24  H   WAT E   5       2.872   1.241   0.574  1.00  0.00           H  
+HETATM   25  H1  WAT E   5       3.763   1.405   1.844  1.00  0.00           H  
+TER      26      WAT E   5
+HETATM   27  O   WAT F   6       0.736   9.802   3.692  1.00  0.00           O  
+HETATM   28  H   WAT F   6       0.570   9.028   3.105  1.00  0.00           H  
+HETATM   29  H1  WAT F   6       0.045  10.430   3.467  1.00  0.00           H  
+TER      30      WAT F   6
+HETATM   31  O   WAT G   7       9.308   0.475   9.063  1.00  0.00           O  
+HETATM   32  H   WAT G   7       9.445   0.533   8.107  1.00  0.00           H  
+HETATM   33  H1  WAT G   7       9.293   1.407   9.384  1.00  0.00           H  
+TER      34      WAT G   7
+HETATM   35  O   WAT H   8       7.594   5.712   0.711  1.00  0.00           O  
+HETATM   36  H   WAT H   8       8.544   5.566   0.934  1.00  0.00           H  
+HETATM   37  H1  WAT H   8       7.433   6.704   0.790  1.00  0.00           H  
+TER      38      WAT H   8
+HETATM   39  O   WAT I   9      10.148   5.299   1.592  1.00  0.00           O  
+HETATM   40  H   WAT I   9      10.156   4.392   1.211  1.00  0.00           H  
+HETATM   41  H1  WAT I   9      10.020   5.125   2.563  1.00  0.00           H  
+TER      42      WAT I   9
+HETATM   43  O   WAT J  10       2.619   1.503   4.711  1.00  0.00           O  
+HETATM   44  H   WAT J  10       1.841   1.457   4.088  1.00  0.00           H  
+HETATM   45  H1  WAT J  10       3.351   1.682   4.110  1.00  0.00           H  
+TER      46      WAT J  10
+HETATM   47  O   WAT K  11       5.686   7.275   5.892  1.00  0.00           O  
+HETATM   48  H   WAT K  11       5.885   8.232   5.880  1.00  0.00           H  
+HETATM   49  H1  WAT K  11       5.017   7.127   6.567  1.00  0.00           H  
+TER      50      WAT K  11
+HETATM   51  O   WAT L  12       9.046   1.452   6.441  1.00  0.00           O  
+HETATM   52  H   WAT L  12       8.521   2.113   5.922  1.00  0.00           H  
+HETATM   53  H1  WAT L  12       9.717   1.220   5.768  1.00  0.00           H  
+TER      54      WAT L  12
+HETATM   55  O   WAT M  13       2.070   6.003   2.450  1.00  0.00           O  
+HETATM   56  H   WAT M  13       1.732   5.638   3.307  1.00  0.00           H  
+HETATM   57  H1  WAT M  13       2.800   6.634   2.619  1.00  0.00           H  
+TER      58      WAT M  13
+HETATM   59  O   WAT N  14       1.183   7.305   5.653  1.00  0.00           O  
+HETATM   60  H   WAT N  14       1.798   7.869   5.123  1.00  0.00           H  
+HETATM   61  H1  WAT N  14       0.515   7.919   5.991  1.00  0.00           H  
+TER      62      WAT N  14
+HETATM   63  O   WAT O  15       9.618  10.381   3.824  1.00  0.00           O  
+HETATM   64  H   WAT O  15       9.395  10.215   4.748  1.00  0.00           H  
+HETATM   65  H1  WAT O  15       9.877   9.509   3.495  1.00  0.00           H  
+TER      66      WAT O  15
+HETATM   67  O   WAT P  16      10.039   5.403  10.085  1.00  0.00           O  
+HETATM   68  H   WAT P  16      10.323   4.961   9.261  1.00  0.00           H  
+HETATM   69  H1  WAT P  16       9.498   6.134   9.758  1.00  0.00           H  
+TER      70      WAT P  16
+HETATM   71  O   WAT Q  17       1.798   3.380   6.402  1.00  0.00           O  
+HETATM   72  H   WAT Q  17       1.305   2.787   7.013  1.00  0.00           H  
+HETATM   73  H1  WAT Q  17       2.152   2.763   5.717  1.00  0.00           H  
+TER      74      WAT Q  17
+HETATM   75  O   WAT R  18       0.719   1.520   2.826  1.00  0.00           O  
+HETATM   76  H   WAT R  18       1.472   1.507   2.188  1.00  0.00           H  
+HETATM   77  H1  WAT R  18       0.306   2.367   2.599  1.00  0.00           H  
+TER      78      WAT R  18
+HETATM   79  O   WAT S  19       1.005   1.517   8.120  1.00  0.00           O  
+HETATM   80  H   WAT S  19       1.695   1.306   8.803  1.00  0.00           H  
+HETATM   81  H1  WAT S  19       0.169   1.403   8.577  1.00  0.00           H  
+TER      82      WAT S  19
+HETATM   83  O   WAT T  20       8.848  10.107   1.013  1.00  0.00           O  
+HETATM   84  H   WAT T  20       9.565   9.458   1.119  1.00  0.00           H  
+HETATM   85  H1  WAT T  20       8.831  10.534   1.888  1.00  0.00           H  
+TER      86      WAT T  20
+HETATM   87  O   WAT U  21       0.840   3.775   0.964  1.00  0.00           O  
+HETATM   88  H   WAT U  21       1.726   3.411   0.847  1.00  0.00           H  
+HETATM   89  H1  WAT U  21       0.996   4.649   1.342  1.00  0.00           H  
+TER      90      WAT U  21
+HETATM   91  O   WAT V  22       7.617   8.128   4.009  1.00  0.00           O  
+HETATM   92  H   WAT V  22       6.982   7.407   4.104  1.00  0.00           H  
+HETATM   93  H1  WAT V  22       7.903   8.021   3.093  1.00  0.00           H  
+TER      94      WAT V  22
+HETATM   95  O   WAT W  23       0.717   5.021   4.494  1.00  0.00           O  
+HETATM   96  H   WAT W  23       1.032   4.372   5.163  1.00  0.00           H  
+HETATM   97  H1  WAT W  23       0.736   5.891   4.967  1.00  0.00           H  
+TER      98      WAT W  23
+HETATM   99  O   WAT X  24       8.304  10.408   7.119  1.00  0.00           O  
+HETATM  100  H   WAT X  24       9.225  10.288   7.410  1.00  0.00           H  
+HETATM  101  H1  WAT X  24       7.855  10.585   7.955  1.00  0.00           H  
+TER     102      WAT X  24
+HETATM  103  O   WAT Y  25       6.068   3.730   9.956  1.00  0.00           O  
+HETATM  104  H   WAT Y  25       5.410   3.306   9.378  1.00  0.00           H  
+HETATM  105  H1  WAT Y  25       5.723   3.612  10.845  1.00  0.00           H  
+TER     106      WAT Y  25
+HETATM  107  O   WAT Z  26       7.044   8.100   1.301  1.00  0.00           O  
+HETATM  108  H   WAT Z  26       7.722   8.819   1.154  1.00  0.00           H  
+HETATM  109  H1  WAT Z  26       6.295   8.518   0.799  1.00  0.00           H  
+TER     110      WAT Z  26
+HETATM  111  O   WAT A  27       6.155   9.861   5.497  1.00  0.00           O  
+HETATM  112  H   WAT A  27       7.006  10.141   5.900  1.00  0.00           H  
+HETATM  113  H1  WAT A  27       5.454  10.371   5.934  1.00  0.00           H  
+TER     114      WAT A  27
+HETATM  115  O   WAT B  28       3.090   1.135   9.896  1.00  0.00           O  
+HETATM  116  H   WAT B  28       3.662   1.487   9.193  1.00  0.00           H  
+HETATM  117  H1  WAT B  28       2.816   1.942  10.373  1.00  0.00           H  
+TER     118      WAT B  28
+HETATM  119  O   WAT C  29       6.102   3.043   0.774  1.00  0.00           O  
+HETATM  120  H   WAT C  29       5.195   3.248   0.497  1.00  0.00           H  
+HETATM  121  H1  WAT C  29       6.549   3.904   0.669  1.00  0.00           H  
+TER     122      WAT C  29
+HETATM  123  O   WAT D  30       8.613   7.523   8.433  1.00  0.00           O  
+HETATM  124  H   WAT D  30       9.112   8.104   7.841  1.00  0.00           H  
+HETATM  125  H1  WAT D  30       8.222   6.852   7.821  1.00  0.00           H  
+TER     126      WAT D  30
+HETATM  127  O   WAT E  31       9.973   2.633   0.839  1.00  0.00           O  
+HETATM  128  H   WAT E  31       9.255   2.216   1.364  1.00  0.00           H  
+HETATM  129  H1  WAT E  31      10.775   2.228   1.191  1.00  0.00           H  
+TER     130      WAT E  31
+HETATM  131  O   WAT F  32      10.857   5.840   6.195  1.00  0.00           O  
+HETATM  132  H   WAT F  32       0.046   6.611   6.742  1.00  0.00           H  
+HETATM  133  H1  WAT F  32      10.726   5.113   6.845  1.00  0.00           H  
+TER     134      WAT F  32
+HETATM  135  O   WAT G  33       0.663   8.020   1.647  1.00  0.00           O  
+HETATM  136  H   WAT G  33       1.058   7.148   1.920  1.00  0.00           H  
+HETATM  137  H1  WAT G  33      10.868   7.785   1.157  1.00  0.00           H  
+TER     138      WAT G  33
+HETATM  139  O   WAT H  34       0.832   5.764   9.003  1.00  0.00           O  
+HETATM  140  H   WAT H  34       0.567   5.491   8.118  1.00  0.00           H  
+HETATM  141  H1  WAT H  34       1.208   4.952   9.406  1.00  0.00           H  
+TER     142      WAT H  34
+HETATM  143  O   WAT I  35       2.230   3.678  10.284  1.00  0.00           O  
+HETATM  144  H   WAT I  35       2.544   4.436  10.804  1.00  0.00           H  
+HETATM  145  H1  WAT I  35       2.837   3.688   9.494  1.00  0.00           H  
+TER     146      WAT I  35
+HETATM  147  O   WAT J  36       3.911   3.585   8.223  1.00  0.00           O  
+HETATM  148  H   WAT J  36       4.269   4.466   8.018  1.00  0.00           H  
+HETATM  149  H1  WAT J  36       3.240   3.427   7.524  1.00  0.00           H  
+TER     150      WAT J  36
+HETATM  151  O   WAT K  37       0.834   8.708  10.065  1.00  0.00           O  
+HETATM  152  H   WAT K  37       0.349   8.642  10.895  1.00  0.00           H  
+HETATM  153  H1  WAT K  37       0.882   7.788   9.746  1.00  0.00           H  
+TER     154      WAT K  37
+HETATM  155  O   WAT L  38       3.458   8.992   9.986  1.00  0.00           O  
+HETATM  156  H   WAT L  38       2.523   9.134  10.251  1.00  0.00           H  
+HETATM  157  H1  WAT L  38       3.330   8.542   9.112  1.00  0.00           H  
+TER     158      WAT L  38
+HETATM  159  O   WAT M  39       4.054   7.695   2.026  1.00  0.00           O  
+HETATM  160  H   WAT M  39       5.012   7.793   2.128  1.00  0.00           H  
+HETATM  161  H1  WAT M  39       3.712   8.609   1.923  1.00  0.00           H  
+TER     162      WAT M  39
+HETATM  163  O   WAT N  40      10.149   1.690   4.091  1.00  0.00           O  
+HETATM  164  H   WAT N  40      10.084   2.652   4.237  1.00  0.00           H  
+HETATM  165  H1  WAT N  40       9.295   1.476   3.689  1.00  0.00           H  
+TER     166      WAT N  40
+HETATM  167  O   WAT O  41       6.720   2.111   7.635  1.00  0.00           O  
+HETATM  168  H   WAT O  41       6.364   1.571   8.372  1.00  0.00           H  
+HETATM  169  H1  WAT O  41       7.638   1.792   7.579  1.00  0.00           H  
+TER     170      WAT O  41
+HETATM  171  O   WAT P  42       5.333   5.848   8.476  1.00  0.00           O  
+HETATM  172  H   WAT P  42       5.609   6.783   8.593  1.00  0.00           H  
+HETATM  173  H1  WAT P  42       5.882   5.294   9.061  1.00  0.00           H  
+TER     174      WAT P  42
+HETATM  175  O   WAT Q  43      10.336   9.940   8.813  1.00  0.00           O  
+HETATM  176  H   WAT Q  43       9.795  10.384   9.481  1.00  0.00           H  
+HETATM  177  H1  WAT Q  43       0.183  10.400   8.809  1.00  0.00           H  
+TER     178      WAT Q  43
+HETATM  179  O   WAT R  44       5.771   8.480   8.635  1.00  0.00           O  
+HETATM  180  H   WAT R  44       6.740   8.505   8.682  1.00  0.00           H  
+HETATM  181  H1  WAT R  44       5.411   8.815   9.467  1.00  0.00           H  
+TER     182      WAT R  44
+HETATM  183  O   WAT S  45       9.863   4.011   7.684  1.00  0.00           O  
+HETATM  184  H   WAT S  45       9.022   4.325   7.314  1.00  0.00           H  
+HETATM  185  H1  WAT S  45       9.720   3.065   7.791  1.00  0.00           H  
+TER     186      WAT S  45
+HETATM  187  O   WAT T  46       5.688   1.158   5.296  1.00  0.00           O  
+HETATM  188  H   WAT T  46       4.864   0.993   5.799  1.00  0.00           H  
+HETATM  189  H1  WAT T  46       6.298   1.371   6.036  1.00  0.00           H  
+TER     190      WAT T  46
+HETATM  191  O   WAT U  47       3.761   9.996   6.887  1.00  0.00           O  
+HETATM  192  H   WAT U  47       4.275   9.359   7.404  1.00  0.00           H  
+HETATM  193  H1  WAT U  47       2.823   9.845   7.113  1.00  0.00           H  
+TER     194      WAT U  47
+HETATM  195  O   WAT V  48       8.766   2.884   9.865  1.00  0.00           O  
+HETATM  196  H   WAT V  48       9.093   3.768  10.118  1.00  0.00           H  
+HETATM  197  H1  WAT V  48       7.798   2.934   9.907  1.00  0.00           H  
+TER     198      WAT V  48
+HETATM  199  O   WAT W  49       2.978  10.221   2.057  1.00  0.00           O  
+HETATM  200  H   WAT W  49       2.173  10.113   2.597  1.00  0.00           H  
+HETATM  201  H1  WAT W  49       2.710  10.406   1.153  1.00  0.00           H  
+TER     202      WAT W  49
+HETATM  203  O   WAT X  50       0.991   9.780   6.618  1.00  0.00           O  
+HETATM  204  H   WAT X  50       1.052  10.045   5.682  1.00  0.00           H  
+HETATM  205  H1  WAT X  50       0.557  10.501   7.080  1.00  0.00           H  
+TER     206      WAT X  50
+HETATM  207  O   WAT Y  51       3.704   0.975   7.122  1.00  0.00           O  
+HETATM  208  H   WAT Y  51       2.881   0.974   6.610  1.00  0.00           H  
+HETATM  209  H1  WAT Y  51       3.722   0.090   7.507  1.00  0.00           H  
+TER     210      WAT Y  51
+HETATM  211  O   WAT Z  52       5.450   9.836   0.329  1.00  0.00           O  
+HETATM  212  H   WAT Z  52       5.517  10.193   1.249  1.00  0.00           H  
+HETATM  213  H1  WAT Z  52       6.093  10.343  10.820  1.00  0.00           H  
+TER     214      WAT Z  52
+HETATM  215  O   WAT A  53       6.629   0.745   9.812  1.00  0.00           O  
+HETATM  216  H   WAT A  53       7.555   0.462   9.624  1.00  0.00           H  
+HETATM  217  H1  WAT A  53       6.166  10.967  10.135  1.00  0.00           H  
+TER     218      WAT A  53
+HETATM  219  O   WAT B  54       7.984   5.814   6.394  1.00  0.00           O  
+HETATM  220  H   WAT B  54       8.738   6.332   6.062  1.00  0.00           H  
+HETATM  221  H1  WAT B  54       7.166   6.297   6.143  1.00  0.00           H  
+TER     222      WAT B  54
+HETATM  223  O   WAT C  55      10.180   7.969   2.087  1.00  0.00           O  
+HETATM  224  H   WAT C  55      10.082   7.029   1.800  1.00  0.00           H  
+HETATM  225  H1  WAT C  55       0.137   8.093   2.039  1.00  0.00           H  
+TER     226      WAT C  55
+HETATM  227  O   WAT D  56       9.625   4.726   4.110  1.00  0.00           O  
+HETATM  228  H   WAT D  56       8.686   4.921   4.234  1.00  0.00           H  
+HETATM  229  H1  WAT D  56      10.112   5.174   4.824  1.00  0.00           H  
+TER     230      WAT D  56
+HETATM  231  O   WAT E  57       3.135   8.853   4.569  1.00  0.00           O  
+HETATM  232  H   WAT E  57       3.872   8.366   4.191  1.00  0.00           H  
+HETATM  233  H1  WAT E  57       3.464   9.270   5.402  1.00  0.00           H  
+TER     234      WAT E  57
+HETATM  235  O   WAT F  58       5.593  10.359   2.949  1.00  0.00           O  
+HETATM  236  H   WAT F  58       5.942  10.199   3.858  1.00  0.00           H  
+HETATM  237  H1  WAT F  58       4.637  10.473   3.070  1.00  0.00           H  
+TER     238      WAT F  58
+HETATM  239  O   WAT G  59       7.966   9.928  10.063  1.00  0.00           O  
+HETATM  240  H   WAT G  59       8.287   9.016  10.044  1.00  0.00           H  
+HETATM  241  H1  WAT G  59       7.273   9.942  10.728  1.00  0.00           H  
+TER     242      WAT G  59
+HETATM  243  O   WAT H  60       3.013   7.292   7.700  1.00  0.00           O  
+HETATM  244  H   WAT H  60       2.652   6.680   8.373  1.00  0.00           H  
+HETATM  245  H1  WAT H  60       2.327   7.350   6.999  1.00  0.00           H  
+TER     246      WAT H  60
+HETATM  247  O   WAT I  61       7.485   3.271   5.223  1.00  0.00           O  
+HETATM  248  H   WAT I  61       6.914   3.478   5.962  1.00  0.00           H  
+HETATM  249  H1  WAT I  61       6.923   2.798   4.590  1.00  0.00           H  
+TER     250      WAT I  61
+HETATM  251  O   WAT J  62       7.796   1.326   1.901  1.00  0.00           O  
+HETATM  252  H   WAT J  62       7.988   0.598   1.302  1.00  0.00           H  
+HETATM  253  H1  WAT J  62       7.267   1.973   1.363  1.00  0.00           H  
+TER     254      WAT J  62
+HETATM  255  O   WAT K  63       6.866   5.546   3.289  1.00  0.00           O  
+HETATM  256  H   WAT K  63       7.108   5.577   2.334  1.00  0.00           H  
+HETATM  257  H1  WAT K  63       6.369   4.717   3.448  1.00  0.00           H  
+TER     258      WAT K  63
+HETATM  259  O   WAT L  64       5.072   1.062   2.657  1.00  0.00           O  
+HETATM  260  H   WAT L  64       5.911   0.857   2.215  1.00  0.00           H  
+HETATM  261  H1  WAT L  64       5.303   1.048   3.620  1.00  0.00           H  
+TER     262      WAT L  64
+CONECT    1    8    2
+CONECT    2    1    3    4    5
+CONECT    3    2    6    7    9
+CONECT    4    2
+CONECT    5    2
+CONECT    6    3
+CONECT    7    3
+CONECT    8    1
+CONECT    9    3
+CONECT   11   12   13
+CONECT   12   11
+CONECT   13   11
+CONECT   15   16   17
+CONECT   16   15
+CONECT   17   15
+CONECT   19   20   21
+CONECT   20   19
+CONECT   21   19
+CONECT   23   24   25
+CONECT   24   23
+CONECT   25   23
+CONECT   27   28   29
+CONECT   28   27
+CONECT   29   27
+CONECT   31   32   33
+CONECT   32   31
+CONECT   33   31
+CONECT   35   36   37
+CONECT   36   35
+CONECT   37   35
+CONECT   39   40   41
+CONECT   40   39
+CONECT   41   39
+CONECT   43   44   45
+CONECT   44   43
+CONECT   45   43
+CONECT   47   48   49
+CONECT   48   47
+CONECT   49   47
+CONECT   51   52   53
+CONECT   52   51
+CONECT   53   51
+CONECT   55   56   57
+CONECT   56   55
+CONECT   57   55
+CONECT   59   60   61
+CONECT   60   59
+CONECT   61   59
+CONECT   63   64   65
+CONECT   64   63
+CONECT   65   63
+CONECT   67   68   69
+CONECT   68   67
+CONECT   69   67
+CONECT   71   72   73
+CONECT   72   71
+CONECT   73   71
+CONECT   75   76   77
+CONECT   76   75
+CONECT   77   75
+CONECT   79   80   81
+CONECT   80   79
+CONECT   81   79
+CONECT   83   84   85
+CONECT   84   83
+CONECT   85   83
+CONECT   87   88   89
+CONECT   88   87
+CONECT   89   87
+CONECT   91   92   93
+CONECT   92   91
+CONECT   93   91
+CONECT   95   96   97
+CONECT   96   95
+CONECT   97   95
+CONECT   99  100  101
+CONECT  100   99
+CONECT  101   99
+CONECT  103  104  105
+CONECT  104  103
+CONECT  105  103
+CONECT  107  108  109
+CONECT  108  107
+CONECT  109  107
+CONECT  111  112  113
+CONECT  112  111
+CONECT  113  111
+CONECT  115  116  117
+CONECT  116  115
+CONECT  117  115
+CONECT  119  120  121
+CONECT  120  119
+CONECT  121  119
+CONECT  123  124  125
+CONECT  124  123
+CONECT  125  123
+CONECT  127  128  129
+CONECT  128  127
+CONECT  129  127
+CONECT  131  132  133
+CONECT  132  131
+CONECT  133  131
+CONECT  135  136  137
+CONECT  136  135
+CONECT  137  135
+CONECT  139  140  141
+CONECT  140  139
+CONECT  141  139
+CONECT  143  144  145
+CONECT  144  143
+CONECT  145  143
+CONECT  147  148  149
+CONECT  148  147
+CONECT  149  147
+CONECT  151  152  153
+CONECT  152  151
+CONECT  153  151
+CONECT  155  156  157
+CONECT  156  155
+CONECT  157  155
+CONECT  159  160  161
+CONECT  160  159
+CONECT  161  159
+CONECT  163  164  165
+CONECT  164  163
+CONECT  165  163
+CONECT  167  168  169
+CONECT  168  167
+CONECT  169  167
+CONECT  171  172  173
+CONECT  172  171
+CONECT  173  171
+CONECT  175  176  177
+CONECT  176  175
+CONECT  177  175
+CONECT  179  180  181
+CONECT  180  179
+CONECT  181  179
+CONECT  183  184  185
+CONECT  184  183
+CONECT  185  183
+CONECT  187  188  189
+CONECT  188  187
+CONECT  189  187
+CONECT  191  192  193
+CONECT  192  191
+CONECT  193  191
+CONECT  195  196  197
+CONECT  196  195
+CONECT  197  195
+CONECT  199  200  201
+CONECT  200  199
+CONECT  201  199
+CONECT  203  204  205
+CONECT  204  203
+CONECT  205  203
+CONECT  207  208  209
+CONECT  208  207
+CONECT  209  207
+CONECT  211  212  213
+CONECT  212  211
+CONECT  213  211
+CONECT  215  216  217
+CONECT  216  215
+CONECT  217  215
+CONECT  219  220  221
+CONECT  220  219
+CONECT  221  219
+CONECT  223  224  225
+CONECT  224  223
+CONECT  225  223
+CONECT  227  228  229
+CONECT  228  227
+CONECT  229  227
+CONECT  231  232  233
+CONECT  232  231
+CONECT  233  231
+CONECT  235  236  237
+CONECT  236  235
+CONECT  237  235
+CONECT  239  240  241
+CONECT  240  239
+CONECT  241  239
+CONECT  243  244  245
+CONECT  244  243
+CONECT  245  243
+CONECT  247  248  249
+CONECT  248  247
+CONECT  249  247
+CONECT  251  252  253
+CONECT  252  251
+CONECT  253  251
+CONECT  255  256  257
+CONECT  256  255
+CONECT  257  255
+CONECT  259  260  261
+CONECT  260  259
+CONECT  261  259
+END
