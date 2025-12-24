@@ -1,0 +1,78 @@
+ATOM      1  C   ACE A 188      -3.406  19.775  33.987  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.556  18.785  34.683  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.237  19.910  33.040  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.343  19.558  33.545  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.412  19.266  32.181  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -2.089  20.929  32.691  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.513  21.656  36.986  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.081  21.052  36.961  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.584  21.419  34.049  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.270  20.820  34.016  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.412  22.447  33.413  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.446  20.812  34.859  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.238  21.621  36.151  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.340  22.185  37.922  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.329  22.157  36.471  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.834  20.644  37.242  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.928  21.661  37.851  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.292  20.029  37.271  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.152  21.041  36.399  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.179  21.593  33.380  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.650  19.775  35.120  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.992  22.640  35.845  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.920  21.312  33.389  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.771  20.784  34.097  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.851  19.934  34.621  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.780  20.680  33.588  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.136  22.327  33.717  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.735  21.337  32.317  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -2.991  19.511  41.468  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.577  19.242  42.726  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.943  20.277  40.565  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.497  21.353  41.314  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.352  22.637  40.743  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.724  23.650  41.805  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.309  24.925  41.340  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.073  20.093  41.594  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -2.729  18.557  41.013  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -4.009  20.057  42.998  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.404  20.643  39.692  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.759  19.636  40.229  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.315  22.814  40.441  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -4.985  22.745  39.858  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.799  23.620  41.992  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.204  23.380  42.728  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.557  25.585  41.987  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+CONECT    1    3    2   10
+CONECT    2    1
+CONECT    3    1    5    4    6
+CONECT    4    3
+CONECT    5    3
+CONECT    6    3
+CONECT    9   24
+CONECT   10    1
+CONECT   23   27   28   26   24
+CONECT   24   25    9   23
+CONECT   25   24
+CONECT   26   23
+CONECT   27   23
+CONECT   28   23
+CONECT   29   30   31   36   37
+CONECT   30   29   38
+CONECT   31   29   32   39   40
+CONECT   32   31   33
+CONECT   33   32   34   41   42
+CONECT   34   33   35   43   44
+CONECT   35   34   45
+CONECT   36   29
+CONECT   37   29
+CONECT   38   30
+CONECT   39   31
+CONECT   40   31
+CONECT   41   33
+CONECT   42   33
+CONECT   43   34
+CONECT   44   34
+CONECT   45   35
+END

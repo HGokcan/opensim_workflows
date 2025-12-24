@@ -1,0 +1,608 @@
+MODEL        0
+ATOM      1  C   ACE A 188      -3.393  19.791  33.966  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.524  18.817  34.679  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.266  19.924  32.969  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.373  19.466  33.410  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.497  19.385  32.040  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -2.060  20.958  32.701  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.522  21.653  36.974  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.092  21.071  36.969  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.593  21.383  34.042  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.278  20.836  34.003  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.436  22.430  33.436  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.438  20.804  34.856  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.239  21.635  36.136  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.326  22.131  37.933  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.314  22.212  36.484  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.848  20.638  37.181  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.903  21.694  37.839  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.335  20.068  37.357  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.176  20.969  36.391  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.224  21.586  33.348  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.633  19.775  35.104  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.970  22.638  35.826  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.925  21.251  33.365  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.771  20.730  34.093  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.826  19.882  34.612  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.742  20.560  33.458  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.211  22.217  33.774  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.709  21.383  32.308  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -3.026  19.491  41.514  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.568  19.279  42.788  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.989  20.267  40.618  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.519  21.353  41.372  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.363  22.626  40.771  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.737  23.645  41.832  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.322  24.936  41.379  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.081  20.042  41.608  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -2.808  18.513  41.078  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.964  20.120  43.059  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.454  20.622  39.727  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.803  19.618  40.294  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.321  22.778  40.468  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.014  22.733  39.901  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.809  23.624  42.031  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.203  23.359  42.745  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.449  25.563  42.089  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        1
+ATOM      1  C   ACE A 188      -3.416  19.814  33.968  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.569  18.836  34.687  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.224  19.881  33.062  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.304  19.419  33.447  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.511  19.408  32.106  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -2.051  20.896  32.748  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.519  21.643  36.899  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.098  21.019  36.930  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.598  21.360  34.065  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.254  20.863  33.991  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.430  22.393  33.441  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.419  20.790  34.823  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.227  21.592  36.099  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.338  22.102  37.861  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.345  22.176  36.438  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.871  20.637  37.136  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.936  21.682  37.789  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.356  20.026  37.302  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.154  20.981  36.389  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.219  21.604  33.317  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.603  19.757  35.114  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -5.014  22.623  35.789  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.881  21.271  33.369  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.790  20.715  34.096  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.879  19.866  34.608  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.669  20.544  33.436  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.267  22.204  33.767  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.653  21.345  32.317  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -3.034  19.461  41.451  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.527  19.406  42.793  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.869  20.357  40.552  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.525  21.388  41.304  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.508  22.685  40.702  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.773  23.723  41.757  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.304  24.994  41.371  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.113  20.032  41.548  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -2.802  18.477  41.034  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.903  20.266  43.045  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.399  20.727  39.626  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.731  19.725  40.301  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.471  22.847  40.410  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.104  22.752  39.803  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.842  23.688  41.982  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.262  23.443  42.669  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.512  25.609  42.080  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        2
+ATOM      1  C   ACE A 188      -3.387  19.826  33.989  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.649  18.860  34.684  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.161  19.868  33.154  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.364  19.319  33.668  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.403  19.273  32.276  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -1.844  20.882  32.955  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.533  21.594  36.846  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.075  20.939  36.906  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.589  21.318  34.060  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.240  20.905  33.960  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.434  22.365  33.457  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.407  20.764  34.800  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.214  21.545  36.070  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.388  22.088  37.792  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.300  22.139  36.292  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.883  20.573  37.043  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.958  21.575  37.800  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.305  19.917  37.182  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.144  20.898  36.359  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.208  21.664  33.296  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.496  19.687  35.022  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.922  22.573  35.765  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.867  21.287  33.358  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.786  20.717  34.131  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.933  19.843  34.582  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.726  20.613  33.391  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.152  22.265  33.770  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.510  21.495  32.358  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -2.992  19.388  41.388  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.467  19.439  42.742  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.783  20.362  40.445  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.513  21.345  41.208  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.619  22.643  40.636  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.843  23.675  41.744  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.266  24.950  41.435  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -1.898  19.620  41.375  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -3.062  18.351  41.053  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.851  20.341  42.793  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.110  20.815  39.701  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.550  19.789  39.854  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.680  22.960  40.137  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.402  22.679  39.878  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.900  23.824  41.985  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.339  23.224  42.589  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.583  25.564  42.101  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        3
+ATOM      1  C   ACE A 188      -3.404  19.839  33.985  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.621  18.853  34.685  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.152  19.876  33.136  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.551  19.312  33.818  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.217  19.292  32.230  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -1.618  20.815  32.956  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.529  21.612  36.888  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.082  20.989  36.934  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.587  21.337  34.048  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.242  20.862  33.975  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.443  22.387  33.448  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.408  20.774  34.811  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.215  21.571  36.127  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.461  22.116  37.845  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.243  22.146  36.251  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.911  20.597  37.021  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.868  21.436  37.923  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.281  19.944  37.136  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.154  20.950  36.400  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.139  21.650  33.353  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.541  19.697  35.026  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.880  22.579  35.816  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.867  21.292  33.367  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.787  20.699  34.122  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.836  19.841  34.638  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.817  20.730  33.298  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.063  22.269  33.827  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.533  21.554  32.369  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -3.037  19.364  41.423  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.467  19.427  42.728  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.808  20.351  40.491  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.493  21.330  41.245  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.571  22.644  40.670  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.816  23.636  41.800  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.275  24.903  41.449  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -1.961  19.296  41.238  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -3.458  18.435  41.073  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.855  20.327  42.794  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -2.966  20.903  40.134  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.268  19.927  39.592  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.811  22.919  39.911  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.515  22.597  40.127  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.886  23.788  41.969  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.392  23.168  42.702  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.528  25.562  42.104  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        4
+ATOM      1  C   ACE A 188      -3.413  19.795  33.953  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.529  18.830  34.684  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.184  19.857  33.094  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.454  19.289  33.640  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.277  19.363  32.140  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -1.782  20.875  32.882  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.536  21.668  36.923  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.084  21.025  36.974  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.607  21.372  34.061  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.280  20.846  34.005  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.446  22.405  33.420  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.430  20.812  34.864  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.224  21.620  36.140  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.455  22.142  37.910  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.323  22.221  36.401  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.927  20.664  37.125  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.976  21.584  37.915  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.299  19.973  37.145  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.166  21.158  36.430  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.123  21.647  33.411  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.652  19.783  35.165  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -5.055  22.657  35.861  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.880  21.295  33.379  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.773  20.687  34.072  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.874  19.861  34.632  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.761  20.608  33.396  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.185  22.239  33.831  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.596  21.443  32.339  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -3.199  19.337  41.430  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.529  19.439  42.827  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.758  20.449  40.599  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.528  21.379  41.351  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.569  22.652  40.742  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.760  23.696  41.809  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.317  24.950  41.388  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.113  19.411  41.350  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -3.500  18.335  41.078  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.890  20.319  43.069  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -2.939  20.998  40.130  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.413  20.073  39.815  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.658  22.808  40.143  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.444  22.709  40.046  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.836  23.603  41.961  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.281  23.471  42.782  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.440  25.570  42.115  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        5
+ATOM      1  C   ACE A 188      -3.396  19.792  33.968  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.528  18.813  34.675  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.225  19.872  33.019  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.315  19.381  33.340  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.586  19.444  32.089  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -2.076  20.949  32.857  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.547  21.662  36.932  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.097  21.049  36.945  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.593  21.371  34.065  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.270  20.853  33.995  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.446  22.398  33.431  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.451  20.818  34.857  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.251  21.630  36.112  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.256  22.149  37.871  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.332  22.257  36.485  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.895  20.651  37.165  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -4.123  21.605  37.875  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.172  19.981  37.183  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.101  21.166  36.494  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.233  21.689  33.425  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.565  19.791  35.157  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.978  22.630  35.837  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.906  21.266  33.375  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.770  20.731  34.073  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.913  19.891  34.600  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.667  20.491  33.499  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.241  22.208  33.792  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.711  21.431  32.322  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -3.131  19.378  41.496  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.550  19.373  42.852  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.824  20.443  40.574  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.540  21.386  41.382  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.494  22.653  40.746  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.754  23.710  41.798  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.321  25.006  41.335  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.032  19.394  41.453  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -3.461  18.391  41.113  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.858  20.296  43.008  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.015  20.937  39.991  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.544  20.031  39.880  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.469  22.838  40.488  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.158  22.746  39.869  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.778  23.790  42.182  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.079  23.421  42.619  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.369  25.594  42.100  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        6
+ATOM      1  C   ACE A 188      -3.382  19.828  34.002  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.603  18.831  34.676  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.285  19.950  32.997  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.339  19.449  33.230  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.708  19.526  32.077  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -2.045  20.968  32.698  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.495  21.635  36.913  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.102  21.038  36.920  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.592  21.354  34.045  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.248  20.865  33.984  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.430  22.406  33.450  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.400  20.762  34.794  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.231  21.576  36.083  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.312  22.086  37.893  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.311  22.167  36.453  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.873  20.638  37.137  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -4.077  21.534  37.867  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.228  19.964  37.121  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.111  21.232  36.462  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.138  21.617  33.313  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.573  19.732  35.026  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.963  22.574  35.781  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.915  21.247  33.361  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.789  20.748  34.127  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.787  19.862  34.594  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.725  20.547  33.417  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.292  22.155  33.797  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.707  21.331  32.302  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -2.997  19.409  41.471  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.530  19.339  42.779  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.893  20.311  40.526  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.518  21.351  41.289  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.437  22.684  40.710  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.752  23.711  41.782  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.306  24.984  41.350  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -1.912  19.593  41.460  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -3.151  18.397  41.041  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.863  20.229  43.038  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.228  20.884  39.835  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.557  19.701  39.909  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.404  22.913  40.488  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -4.933  22.644  39.752  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.764  23.752  42.207  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.113  23.300  42.548  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.351  25.634  42.063  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        7
+ATOM      1  C   ACE A 188      -3.402  19.827  33.987  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.635  18.859  34.685  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.252  19.966  33.039  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.408  19.343  33.398  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.627  19.464  32.131  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -2.015  20.992  32.834  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.499  21.578  36.900  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.079  20.973  36.945  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.583  21.356  34.037  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.223  20.872  33.980  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.408  22.417  33.457  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.416  20.751  34.787  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.208  21.534  36.089  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.385  22.064  37.870  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.278  22.111  36.368  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.821  20.557  37.093  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -4.048  21.468  37.895  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.236  19.897  37.047  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.125  21.111  36.414  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.156  21.629  33.303  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.533  19.693  34.960  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -5.032  22.553  35.737  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.902  21.244  33.358  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.790  20.716  34.147  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.864  19.787  34.503  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.695  20.542  33.386  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.209  22.229  33.686  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.504  21.409  32.357  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -3.011  19.382  41.385  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.521  19.311  42.710  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.868  20.228  40.509  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.539  21.293  41.203  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.464  22.604  40.677  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.790  23.613  41.807  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.309  24.892  41.431  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.122  20.005  41.473  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -2.694  18.397  41.061  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.906  20.170  42.987  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.348  20.506  39.564  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.716  19.581  40.252  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.420  22.808  40.393  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.106  22.797  39.820  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.883  23.544  41.927  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.310  23.376  42.744  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.483  25.525  42.137  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        8
+ATOM      1  C   ACE A 188      -3.414  19.807  33.954  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.606  18.854  34.694  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.180  19.864  33.107  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.373  19.323  33.635  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.387  19.485  32.100  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -1.888  20.888  33.009  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.537  21.553  36.889  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.063  20.935  36.922  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.591  21.343  34.064  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.260  20.884  33.977  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.432  22.392  33.450  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.434  20.784  34.823  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.232  21.543  36.118  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.358  22.082  37.809  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.318  22.058  36.318  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.873  20.540  37.122  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -4.011  21.436  37.896  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.192  19.881  37.162  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.076  20.983  36.484  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.234  21.672  33.334  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.593  19.725  35.066  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.903  22.574  35.860  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.846  21.268  33.362  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.775  20.711  34.115  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.808  19.789  34.487  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.709  20.622  33.331  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.152  22.233  33.778  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.538  21.416  32.314  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -2.982  19.483  41.426  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.516  19.313  42.697  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.939  20.199  40.469  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.527  21.288  41.180  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.486  22.587  40.688  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.830  23.536  41.798  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.304  24.854  41.474  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.114  20.156  41.505  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -2.633  18.565  40.993  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.915  20.209  42.779  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.471  20.386  39.511  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.822  19.577  40.281  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.520  22.783  40.158  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.286  22.781  39.970  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.914  23.639  41.774  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.541  23.186  42.802  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.608  25.417  42.193  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL        9
+ATOM      1  C   ACE A 188      -3.412  19.801  33.959  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.557  18.839  34.690  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.127  19.822  33.147  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.428  19.189  33.691  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.143  19.411  32.144  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -1.692  20.804  33.062  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.542  21.592  36.911  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.078  20.944  36.920  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.603  21.357  34.079  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.295  20.856  33.971  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.472  22.376  33.441  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.420  20.810  34.854  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.215  21.568  36.147  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.495  22.128  37.854  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.363  22.070  36.356  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.872  20.573  37.166  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.946  21.561  37.836  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.314  19.915  37.173  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.168  21.030  36.366  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.258  21.608  33.287  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.618  19.768  35.167  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.970  22.633  35.939  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.846  21.305  33.356  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.754  20.698  34.088  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.824  19.823  34.556  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.725  20.643  33.448  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.095  22.260  33.841  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.603  21.508  32.302  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -2.919  19.598  41.431  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.511  19.379  42.725  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.999  20.226  40.482  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.489  21.322  41.227  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.530  22.627  40.654  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.856  23.612  41.764  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.281  24.853  41.496  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -1.977  20.176  41.493  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -2.708  18.628  41.019  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -4.032  20.161  43.000  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.543  20.655  39.625  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.709  19.443  40.158  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.567  22.949  40.178  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.281  22.548  39.851  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.930  23.720  41.901  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.472  23.068  42.662  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.573  25.496  42.147  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL       10
+ATOM      1  C   ACE A 188      -3.379  19.810  33.979  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.538  18.825  34.692  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.088  19.862  33.166  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.520  19.152  33.708  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.293  19.405  32.204  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -1.575  20.821  33.091  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.551  21.635  36.953  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.112  21.022  36.946  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.583  21.369  34.081  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.273  20.807  33.959  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.494  22.417  33.426  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.437  20.819  34.867  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.238  21.637  36.174  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.508  22.160  37.903  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.320  22.106  36.321  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.848  20.605  37.134  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.828  21.590  37.854  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.326  19.989  37.192  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.256  20.939  36.297  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.259  21.539  33.252  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.566  19.758  35.102  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.999  22.645  35.839  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.890  21.318  33.380  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.764  20.677  34.055  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.952  19.879  34.618  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.784  20.661  33.460  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.094  22.311  33.794  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.620  21.500  32.342  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -2.988  19.612  41.431  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.508  19.437  42.753  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.926  20.334  40.546  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.510  21.374  41.322  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.616  22.638  40.615  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.917  23.657  41.753  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.282  24.894  41.492  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.092  20.259  41.486  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -2.687  18.608  41.159  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -4.058  20.197  43.001  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.467  20.685  39.647  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.767  19.664  40.274  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.604  22.926  40.342  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.277  22.648  39.728  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.972  23.725  41.993  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.338  23.278  42.608  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.561  25.569  42.102  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+MODEL       11
+ATOM      1  C   ACE A 188      -3.332  19.798  34.010  1.00  0.00      SYS  C  
+ATOM      2  O   ACE A 188      -3.534  18.816  34.691  1.00  0.00      SYS  O  
+ATOM      3  CH3 ACE A 188      -2.108  19.884  33.173  1.00  0.00      SYS  C  
+ATOM      4  H1  ACE A 188      -1.374  19.236  33.580  1.00  0.00      SYS  H  
+ATOM      5  H2  ACE A 188      -2.405  19.573  32.170  1.00  0.00      SYS  H  
+ATOM      6  H3  ACE A 188      -1.656  20.877  33.039  1.00  0.00      SYS  H  
+ATOM      7  CG1 VAL A 189      -6.550  21.684  36.955  1.00  0.00      SYS  C  
+ATOM      8  CG2 VAL A 189      -4.095  21.092  36.953  1.00  0.00      SYS  C  
+ATOM      9  C   VAL A 189      -6.620  21.382  34.033  1.00  0.00      SYS  C  
+ATOM     10  N   VAL A 189      -4.265  20.807  33.958  1.00  0.00      SYS  N  
+ATOM     11  O   VAL A 189      -6.486  22.433  33.442  1.00  0.00      SYS  O  
+ATOM     12  CA  VAL A 189      -5.424  20.806  34.851  1.00  0.00      SYS  C  
+ATOM     13  CB  VAL A 189      -5.265  21.694  36.148  1.00  0.00      SYS  C  
+ATOM     14 HG11 VAL A 189      -6.419  22.205  37.913  1.00  0.00      SYS  H  
+ATOM     15 HG12 VAL A 189      -7.355  22.202  36.427  1.00  0.00      SYS  H  
+ATOM     16 HG13 VAL A 189      -6.865  20.665  37.165  1.00  0.00      SYS  H  
+ATOM     17 HG21 VAL A 189      -3.795  21.670  37.836  1.00  0.00      SYS  H  
+ATOM     18 HG22 VAL A 189      -4.389  20.130  37.361  1.00  0.00      SYS  H  
+ATOM     19 HG23 VAL A 189      -3.208  20.939  36.355  1.00  0.00      SYS  H  
+ATOM     20  H   VAL A 189      -4.190  21.534  33.250  1.00  0.00      SYS  H  
+ATOM     21  HA  VAL A 189      -5.660  19.799  35.167  1.00  0.00      SYS  H  
+ATOM     22  HB  VAL A 189      -4.995  22.678  35.839  1.00  0.00      SYS  H  
+ATOM     23  C   NME A 190      -8.921  21.310  33.409  1.00  0.00      SYS  C  
+ATOM     24  N   NME A 190      -7.777  20.690  34.044  1.00  0.00      SYS  N  
+ATOM     25  H   NME A 190      -7.887  19.976  34.728  1.00  0.00      SYS  H  
+ATOM     26  H1  NME A 190      -9.842  20.707  33.455  1.00  0.00      SYS  H  
+ATOM     27  H2  NME A 190      -9.134  22.283  33.835  1.00  0.00      SYS  H  
+ATOM     28  H3  NME A 190      -8.709  21.397  32.358  1.00  0.00      SYS  H  
+ATOM     29  C1x UNK A   0      -3.008  19.605  41.507  1.00  0.00      SYS  C  
+ATOM     30  O1x UNK A   0      -3.491  19.493  42.788  1.00  0.00      SYS  O  
+ATOM     31  C2x UNK A   0      -3.901  20.435  40.591  1.00  0.00      SYS  C  
+ATOM     32  O2x UNK A   0      -4.523  21.480  41.366  1.00  0.00      SYS  O  
+ATOM     33  C3x UNK A   0      -4.614  22.696  40.689  1.00  0.00      SYS  C  
+ATOM     34  C4x UNK A   0      -4.897  23.709  41.750  1.00  0.00      SYS  C  
+ATOM     35  O3x UNK A   0      -4.279  24.983  41.415  1.00  0.00      SYS  O  
+ATOM     36  H1x UNK A   0      -2.081  20.188  41.556  1.00  0.00      SYS  H  
+ATOM     37  H2x UNK A   0      -2.735  18.657  40.995  1.00  0.00      SYS  H  
+ATOM     38  H3x UNK A   0      -3.972  20.329  42.846  1.00  0.00      SYS  H  
+ATOM     39  H4x UNK A   0      -3.262  20.746  39.749  1.00  0.00      SYS  H  
+ATOM     40  H5x UNK A   0      -4.764  19.897  40.177  1.00  0.00      SYS  H  
+ATOM     41  H6x UNK A   0      -3.678  22.881  40.205  1.00  0.00      SYS  H  
+ATOM     42  H7x UNK A   0      -5.348  22.662  39.867  1.00  0.00      SYS  H  
+ATOM     43  H8x UNK A   0      -5.960  23.847  41.968  1.00  0.00      SYS  H  
+ATOM     44  H9x UNK A   0      -4.515  23.257  42.663  1.00  0.00      SYS  H  
+ATOM     45 H10x UNK A   0      -4.564  25.573  42.103  1.00  0.00      SYS  H  
+TER      46      UNK A   0
+ENDMDL
+CONECT    1    3    2   10
+CONECT    2    1
+CONECT    3    1    5    4    6
+CONECT    4    3
+CONECT    5    3
+CONECT    6    3
+CONECT    9   24
+CONECT   10    1
+CONECT   23   27   28   26   24
+CONECT   24   25    9   23
+CONECT   25   24
+CONECT   26   23
+CONECT   27   23
+CONECT   28   23
+CONECT   29   30   31   36   37
+CONECT   30   29   38
+CONECT   31   29   32   39   40
+CONECT   32   31   33
+CONECT   33   32   34   41   42
+CONECT   34   33   35   43   44
+CONECT   35   34   45
+CONECT   36   29
+CONECT   37   29
+CONECT   38   30
+CONECT   39   31
+CONECT   40   31
+CONECT   41   33
+CONECT   42   33
+CONECT   43   34
+CONECT   44   34
+CONECT   45   35
+END
