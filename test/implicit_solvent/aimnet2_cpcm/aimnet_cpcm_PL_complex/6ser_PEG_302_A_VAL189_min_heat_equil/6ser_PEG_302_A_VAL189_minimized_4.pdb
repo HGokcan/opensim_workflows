@@ -1,0 +1,80 @@
+REMARK   1 CREATED WITH OPENMM 8.2, 2025-12-24
+HETATM    1  C   ACE A 188      -3.407  19.772  33.976  1.00  0.00           C  
+HETATM    2  O   ACE A 188      -3.567  18.748  34.651  1.00  0.00           O  
+HETATM    3  CH3 ACE A 188      -2.222  19.966  33.074  1.00  0.00           C  
+HETATM    4 HH31 ACE A 188      -1.592  19.087  33.100  1.00  0.00           H  
+HETATM    5 HH32 ACE A 188      -2.544  20.152  32.050  1.00  0.00           H  
+HETATM    6 HH33 ACE A 188      -1.643  20.831  33.394  1.00  0.00           H  
+ATOM      7  CG1 VAL A 189      -6.513  21.641  36.983  1.00  0.00           C  
+ATOM      8  CG2 VAL A 189      -4.065  21.069  36.933  1.00  0.00           C  
+ATOM      9  C   VAL A 189      -6.590  21.416  34.032  1.00  0.00           C  
+ATOM     10  N   VAL A 189      -4.279  20.801  34.005  1.00  0.00           N  
+ATOM     11  O   VAL A 189      -6.409  22.441  33.364  1.00  0.00           O  
+ATOM     12  CA  VAL A 189      -5.457  20.811  34.845  1.00  0.00           C  
+ATOM     13  CB  VAL A 189      -5.244  21.614  36.148  1.00  0.00           C  
+ATOM     14 HG11 VAL A 189      -6.346  22.201  37.900  1.00  0.00           H  
+ATOM     15 HG12 VAL A 189      -7.335  22.108  36.441  1.00  0.00           H  
+ATOM     16 HG13 VAL A 189      -6.822  20.632  37.261  1.00  0.00           H  
+ATOM     17 HG21 VAL A 189      -3.887  21.691  37.806  1.00  0.00           H  
+ATOM     18 HG22 VAL A 189      -4.249  20.053  37.278  1.00  0.00           H  
+ATOM     19 HG23 VAL A 189      -3.161  21.054  36.328  1.00  0.00           H  
+ATOM     20  H   VAL A 189      -4.148  21.597  33.399  1.00  0.00           H  
+ATOM     21  HA  VAL A 189      -5.678  19.775  35.104  1.00  0.00           H  
+ATOM     22  HB  VAL A 189      -5.005  22.638  35.849  1.00  0.00           H  
+HETATM   23  C   NME A 190      -8.946  21.314  33.429  1.00  0.00           C  
+HETATM   24  N   NME A 190      -7.775  20.796  34.106  1.00  0.00           N  
+HETATM   25  H   NME A 190      -7.880  20.012  34.725  1.00  0.00           H  
+HETATM   26  H'1 NME A 190      -9.786  20.659  33.634  1.00  0.00           H  
+HETATM   27  H'2 NME A 190      -9.176  22.319  33.778  1.00  0.00           H  
+HETATM   28  H'3 NME A 190      -8.777  21.360  32.356  1.00  0.00           H  
+TER      29      NME A 190
+HETATM   30  C1x UNK X   0      -2.995  19.533  41.461  1.00  0.00           C  
+HETATM   31  O1x UNK X   0      -3.547  19.200  42.734  1.00  0.00           O  
+HETATM   32  C2x UNK X   0      -3.977  20.278  40.580  1.00  0.00           C  
+HETATM   33  O2x UNK X   0      -4.551  21.357  41.313  1.00  0.00           O  
+HETATM   34  C3x UNK X   0      -4.363  22.648  40.756  1.00  0.00           C  
+HETATM   35  C4x UNK X   0      -4.664  23.647  41.846  1.00  0.00           C  
+HETATM   36  O3x UNK X   0      -4.296  24.940  41.365  1.00  0.00           O  
+HETATM   37  H1x UNK X   0      -2.091  20.136  41.590  1.00  0.00           H  
+HETATM   38  H2x UNK X   0      -2.714  18.600  40.976  1.00  0.00           H  
+HETATM   39  H3x UNK X   0      -3.902  20.025  43.089  1.00  0.00           H  
+HETATM   40  H4x UNK X   0      -3.468  20.637  39.685  1.00  0.00           H  
+HETATM   41  H5x UNK X   0      -4.779  19.601  40.272  1.00  0.00           H  
+HETATM   42  H6x UNK X   0      -3.328  22.780  40.424  1.00  0.00           H  
+HETATM   43  H7x UNK X   0      -5.027  22.805  39.898  1.00  0.00           H  
+HETATM   44  H8x UNK X   0      -5.725  23.603  42.108  1.00  0.00           H  
+HETATM   45  H9x UNK X   0      -4.082  23.391  42.737  1.00  0.00           H  
+HETATM   46 H10x UNK X   0      -4.539  25.579  42.045  1.00  0.00           H  
+TER      47      UNK X   0
+CONECT    1    3    2   10
+CONECT    2    1
+CONECT    3    1    4    5    6
+CONECT    4    3
+CONECT    5    3
+CONECT    6    3
+CONECT    9   24
+CONECT   10    1
+CONECT   23   28   27   26   24
+CONECT   24   25    9   23
+CONECT   25   24
+CONECT   26   23
+CONECT   27   23
+CONECT   28   23
+CONECT   30   31   32   37   38
+CONECT   31   30   39
+CONECT   32   30   33   40   41
+CONECT   33   32   34
+CONECT   34   33   35   42   43
+CONECT   35   34   36   44   45
+CONECT   36   35   46
+CONECT   37   30
+CONECT   38   30
+CONECT   39   31
+CONECT   40   32
+CONECT   41   32
+CONECT   42   34
+CONECT   43   34
+CONECT   44   35
+CONECT   45   35
+CONECT   46   36
+END

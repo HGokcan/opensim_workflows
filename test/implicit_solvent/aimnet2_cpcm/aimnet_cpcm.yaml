@@ -1,9 +1,13 @@
-pdbdir: '/Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/implicit_solvent/aimnet2_cpcm'
+pdbdir: "/Users/gokcan/Documents/GitRepos/opensim_workflows/test/implicit_solvent/aimnet2_cpcm"
 protonate: False #skip protonating protein since I have it already
+protein_sim: True
+perform_sim: True
+#-------------------------------------------
 mlpot: True
 mlpot_name: 'aimnet2'
 theory: 'b973c'
 aimnetsol: True
+#-------------------------------------------
 #ligand related
 #this is the spring constant to apply HarmonicRestraintForce
 #we use this when we have protein-ligand and we want to

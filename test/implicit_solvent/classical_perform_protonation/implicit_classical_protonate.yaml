@@ -14,12 +14,12 @@
 #protein: '1aa7A02.pdb'
 #if we want to give the directory where pdb file(s) are
 #this will allow us to get all pdb files under the directory
-pdbdir: '/Users/gokcan/Documents/GitRepos/opensim_workflows/test/implicit_solvent/classical_perform_protonation/'
+pdbdir: "/Users/gokcan/Documents/GitRepos/opensim_workflows/test/implicit_solvent/classical_perform_protonation"
 protein_force_field: 'amber14/protein.ff14SB.xml'
 #if you want to protonate with pkaani, set to True
-protonate: True 
-#
-#-------------------------------------------
+protonate: True #True
+protein_sim: True #this is to differentiate between protein and organic molecule simulations
+perform_sim: True #this can be sent to false when only a box is wanted to be build, check build_box test
 #-------------------------------------------
 # MD RELATED FIELDS
 #

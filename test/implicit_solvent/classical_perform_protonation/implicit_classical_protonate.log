@@ -2,9 +2,11 @@
 
 Input Details:
 
-pdbdir : /Users/gokcan/Documents/GitRepos/opensim_workflows/test/implicit_solvent/classical_perform_protonation/
+pdbdir : /Users/gokcan/Documents/GitRepos/opensim_workflows/test/implicit_solvent/classical_perform_protonation
 protein_force_field : amber14/protein.ff14SB.xml
 protonate : True
+protein_sim : True
+perform_sim : True
 nsteps : 10000
 step_size : 0.002
 temperature : 300
@@ -306,11 +308,11 @@ Aligned trajectories for production can be found under:
    implicit_classical_protonate/1aa7A02_production
 
 
-Total time for openmm system preparation & simulation = 0.40 min ...
+Total time for openmm system preparation & simulation = 0.35 min ...
 
 ==========================================================================================
 
-Total time spent to protonate protein(s) = 1.03 min ...
+Total time spent to protonate protein(s) = 0.28 min ...
 
 Protonated protein PDB file can be found :
      implicit_classical_protonate/1aa7A02_protonated.pdb

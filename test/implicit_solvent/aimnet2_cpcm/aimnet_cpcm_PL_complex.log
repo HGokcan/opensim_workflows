@@ -2,8 +2,10 @@
 
 Input Details:
 
-pdbdir : /Users/gokcan/Documents/GitRepos/simulate_with_openmm/test/implicit_solvent/aimnet2_cpcm
+pdbdir : /Users/gokcan/Documents/GitRepos/opensim_workflows/test/implicit_solvent/aimnet2_cpcm
 protonate : False
+protein_sim : True
+perform_sim : True
 mlpot : True
 mlpot_name : aimnet2
 theory : b973c
@@ -234,7 +236,7 @@ Aligned trajectories for production can be found under:
    aimnet_cpcm_PL_complex/6ser_PEG_302_A_VAL189_production
 
 
-Total time for openmm system preparation & simulation = 6.51 min ...
+Total time for openmm system preparation & simulation = 6.53 min ...
 
 ==========================================================================================
 
