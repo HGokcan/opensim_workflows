@@ -45,6 +45,7 @@ class perform_md():
     def __init__(self,pdbid,total_chg,lig_chg,
                       system,
                       modeller,
+                      isprotein=True,
                       tol_hartree=0.05,
                       nsteps=1000,
                       step_size=0.002,
@@ -76,14 +77,16 @@ class perform_md():
        
        self.reporter_type=reporter_type
        self.strip_waters=strip_waters
+       self.isprotein=isprotein
        
        self.kcal2hartree=1/627.51
        self.hartree2kjmol = 2625.499638 #from opnemm ml code
        self.tolerance=tol_hartree*self.hartree2kjmol
        
        
-       self.pdbid=pdbid.split("/")[-1].strip('_protein')
-
+       self.pdbid=pdbid.split("/")[-1]
+       if(self.pdbid.split("_")[-1]=='protein'): self.pdbid=self.pdbid.strip('_protein')
+          
        self.total_chg=total_chg
        self.lig_chg=lig_chg
        self.prot_chg=total_chg-lig_chg
@@ -232,7 +235,9 @@ class perform_md():
            structure.save(topfile)
            
         elif(self.reporter_type=='gromacs'):
-
+           #print(f"System particles: {self.system.getNumParticles()}")
+           #print(f"Topology atoms: {self.simulation.topology.getNumAtoms()}")
+           
            import parmed as pmd
            #structure = pmd.openmm.load_topology(self.simulation.topology,
            #                                     xyz=self.modeller.positions)  
@@ -241,10 +246,8 @@ class perform_md():
                                                 system=self.system, 
                                                 xyz=self.modeller.positions)
            structure.save(self.topfile+".top") 
-           
-           topfile=self.topfile+".gro"  
-           self.topfile=topfile  
-           structure.save(self.topfile)
+           structure.save(self.topfile+".gro") 
+           self.topfile=self.topfile+".gro"
                                               
    
         elif(self.reporter_type=='amber'):
@@ -1019,28 +1022,31 @@ class perform_md():
                  break
           
           if(min_files_exist):  
-             try:  
-               self.manage_outputs(self.min_traj_files,self.prepdir,save_pdb=self.writetrj_pdb)    
-               print('Aligned minimum files can be found under:', file=sys.stdout , flush=True)
-               print(f'   {self.prepdir}', file=sys.stdout , flush=True) 
-             except:
-               print('Will not align minimized trajectories', file=sys.stdout , flush=True)
+             if(self.isprotein):
+               try:  
+                 self.manage_outputs(self.min_traj_files,self.prepdir,save_pdb=self.writetrj_pdb)    
+                 print('Aligned minimum files can be found under:', file=sys.stdout , flush=True)
+                 print(f'   {self.prepdir}', file=sys.stdout , flush=True) 
+               except:
+                 print('Will not align minimized trajectories', file=sys.stdout , flush=True)
                
           if(os.path.exists(self.heat_traj)): 
-             self.manage_outputs([self.heat_traj],self.prepdir,save_pdb=self.writetrj_pdb)    
-             print('Aligned trajectories for heating can be found under:', file=sys.stdout , flush=True)
-             print(f'   {self.prepdir}', file=sys.stdout , flush=True) 
+             if(self.isprotein):
+               self.manage_outputs([self.heat_traj],self.prepdir,save_pdb=self.writetrj_pdb)    
+               print('Aligned trajectories for heating can be found under:', file=sys.stdout , flush=True)
+               print(f'   {self.prepdir}', file=sys.stdout , flush=True) 
           
           if(os.path.exists(self.equib_traj)): 
-             self.manage_outputs([self.equib_traj],self.prepdir,save_pdb=self.writetrj_pdb)    
-             print('Aligned trajectories for equilibration can be found under:', file=sys.stdout , flush=True)
-             print(f'   {self.prepdir}', file=sys.stdout , flush=True)                                       
-
+             if(self.isprotein):
+               self.manage_outputs([self.equib_traj],self.prepdir,save_pdb=self.writetrj_pdb)    
+               print('Aligned trajectories for equilibration can be found under:', file=sys.stdout , flush=True)
+               print(f'   {self.prepdir}', file=sys.stdout , flush=True)                                       
 
           if(os.path.exists(self.prod_traj)): 
-             self.manage_outputs([self.prod_traj],self.proddir,save_pdb=self.writetrj_pdb)    
-             print('Aligned trajectories for production can be found under:', file=sys.stdout , flush=True)
-             print(f'   {self.proddir}', file=sys.stdout , flush=True)  
+             if(self.isprotein):
+               self.manage_outputs([self.prod_traj],self.proddir,save_pdb=self.writetrj_pdb)    
+               print('Aligned trajectories for production can be found under:', file=sys.stdout , flush=True)
+               print(f'   {self.proddir}', file=sys.stdout , flush=True)  
              
        else:
 

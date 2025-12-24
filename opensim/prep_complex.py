@@ -18,7 +18,7 @@ class get_system:
                       box_vectors=None,system_box_vectors=None):    
 
        self.aimnetsol=settings.aimnetsol
-       
+       self.isprotein=settings.protein_sim
        self.protein=settings.protpdb
        self.ligand=settings.ligsdf
        self.ligand_force_field=settings.ligand_force_field
@@ -165,10 +165,8 @@ class get_system:
                        newPositions.append(deepcopy(self.modeller.positions[atom.index]))
                        
           for bond in self.modeller.topology.bonds():
-               #print(bond[0],bond[1])
                newTopology.addBond(newAtoms[bond[0]], newAtoms[bond[1]], bond.type, bond.order)
-
-          newbonds=newTopology.bonds()   
+          #newbonds=newTopology.bonds()   
           
           """
           #this is for water but we may need to check afterwards?
@@ -192,7 +190,8 @@ class get_system:
                                 
     def handle_input_mol(self):
        
-       if (self.box_sim or self.protein.split(".")[-1]!='pdb'):
+       if ((self.box_sim and self.protein.split(".")[-1]!='pdb')): #or 
+          # not self.isprotein):
           from openff.toolkit import Molecule
           fformat=self.protein.split(".")[-1]
           boxmol = Molecule.from_file(self.protein,allow_undefined_stereo=True,file_format=fformat)
@@ -217,7 +216,9 @@ class get_system:
           self.modeller = Modeller(openmm_topology, openmm_positions)
           
           if(self.box_vectors is not None):
-             if(len(self.box_vectors)!=0): self.define_box()
+             if(len(self.box_vectors)!=0): 
+                 #self.define_box()
+                 self.modeller.topology.setPeriodicBoxVectors(self.box_vectors)
          
           print('   Input has %d atoms' % self.modeller.topology.getNumAtoms(), file=sys.stdout , flush=True)
           #print(f'{self.modeller.topology.bonds()}')

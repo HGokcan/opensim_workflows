@@ -110,11 +110,11 @@ class simulation():
                              
           omm_system,modeller,total_chg,box_vectors,starting_structures=creator.run()   
          
-
           #run MD
           pdbid=self.settings.protpdb.split('.')[0]
 
           md_runner=perform_md(pdbid,total_chg,chg,omm_system,modeller,
+                               isprotein=self.settings.protein_sim,
                                tol_hartree=self.settings.tolerance,
                                nsteps=self.settings.nsteps,
                                step_size=self.settings.step_size,

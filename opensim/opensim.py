@@ -127,6 +127,7 @@ class calculation_settings():
 
        self.reporter_type='amber',
        self.strip_waters=True
+       self.protein_sim=True
                       
                                     
     def read_config(self,config_file):
@@ -308,6 +309,7 @@ class calculation_settings():
        if('protcharge' in config.keys()): self.protcharge=config['protcharge']
        if('chg_method' in config.keys()): self.chg_method=config['chg_method']
        if('drift_restraint' in config.keys()): self.drift_restraint=config['drift_restraint']
+       if('protein_sim' in config.keys()): self.protein_sim=config['protein_sim']
        
        '''
        ###############################################################################
@@ -524,7 +526,6 @@ class md_tool:
       print("%s\n"%('='*90), file=sys.stdout , flush=True)     
       
       if(self.settings.build_box): 
-         if(self.settings.build_box):
             from opensim.build_box import build_box
             builder=build_box(molecules=self.settings.box_molecules,
                               inputdir=self.settings.pdbdir,
