@@ -238,7 +238,7 @@ class build_box():
           x="\n"
           x=x+f"structure {mfile} \n"
           x=x+"  number 1 \n"
-          x=x+"  fixed 0. 0. 0. 0. 0. 0. \n"          
+          x=x+f"  fixed {self.box_a/2} {self.box_b/2} {self.box_c/2} {self.box_a} {self.box_b} {self.box_c}\n"          
           x=x+"  center \n"
           x=x+f"end structure\n"
           x=x+"\n"
@@ -251,26 +251,25 @@ class build_box():
           x=x+f"structure {mfile} \n"
           x=x+f"  number {nmols} \n"
           
-          
-          if(self.center_mol_file is not None):
-             a=-1*(self.box_a/2)
-             b=-1*(self.box_b/2)
-             c=-1*(self.box_c/2)
-             #if length is 10 and we have a molecule at center
-             #inside cube -5. -5. -5. 10.
-             if(self.box_a==self.box_b and self.box_a==self.box_c):
-                x=x+f"  inside cube {a} {b} {c} {self.box_a}\n"
-             else:
-                #This somehow gives an issue
-                x=x+f"  inside box {a} {b} {c} {self.box_a} {self.box_b} {self.box_c}\n"
-                
-                
+          a=self.box_a
+          b=self.box_b
+          c=self.box_c
+          e=self.edge/2
+
+          """
+          if(self.center_mol_file is not None and 
+             (a==b and a==c)):
+             x=x+f"  inside cube {e} {e} {e} {a} {b} {c}\n"
           else:
-             if(self.box_a==self.box_b and self.box_a==self.box_c):
-                 x=x+f"  inside cube 0. 0. 0. {self.box_a}\n"
+             if(a==b and a==c):
+                 x=x+f"  inside cube {e} {e} {e} {a} {b} {c}\n"
              else:
-                 x=x+f"  inside box 0. 0. 0. {self.box_a} {self.box_b} {self.box_c}\n"
-                 
+                 x=x+f"  inside box 0. 0. 0. {a} {b} {c}\n"
+          """
+          if(a==b and a==c):
+             x=x+f"  inside cube {e} {e} {e} {a} {b} {c}\n"
+          else:
+             x=x+f"  inside box {e} {e} {e} {a} {a} {b} {c}\n"             
                  
           x=x+f"end structure\n"
           x=x+"\n"
@@ -375,7 +374,7 @@ class build_box():
              self.box_b=self.box_b*10
              self.box_c=self.box_c*10
              self.box_dimensions=[self.box_a,self.box_b,self.box_c]
-             
+             self.edge=self.edge*10
              
           for i,mfile in enumerate(self.mol_files):
               if(mfile==self.center_mol_file): 
