@@ -343,7 +343,41 @@ class perform_md():
        if(not ismin):                                                                                  
           self.simulation.reporters.append(traj_reporter) 
           return traj_reporter,ftail                    
+      
+    def add_force(self,rest_force,system,rest_type):
+    
+        pos=self.modeller.positions
+        atoms=self.modeller.topology.atoms()
         
+        force = CustomExternalForce("k*periodicdistance(x, y, z, x0, y0, z0)^2")
+        #force_amount = self.restraint_force * kilocalories_per_mole/angstroms**2
+        force_amount = rest_force * kilocalories_per_mole/angstroms**2
+        force.addGlobalParameter("k", force_amount)
+        force.addPerParticleParameter("x0")
+        force.addPerParticleParameter("y0")
+        force.addPerParticleParameter("z0")
+        print("       Restraint force constant k={} ".format(force_amount), file=sys.stdout , flush=True)
+
+
+        for i, (atom_crd, atom) in enumerate(zip(pos, atoms )):
+            
+            if(rest_type==1 and atom.element.symbol!='H'):
+                #apply restraint to all heavy atoms
+                force.addParticle(i, atom_crd.value_in_unit(nanometers))
+            elif(rest_type==2 and 
+                (atom.element.symbol!='H' and 
+                 atom.residue.name!='HOH' and 
+                 atom.name not in ('Na','Cl')) ):
+                    #apply restraint to all heavy atoms except water and ions
+                    force.addParticle(i, atom_crd.value_in_unit(nanometers))
+
+            elif(rest_type==3 and atom.name in  ('CA')): # ('CA', 'C', 'N', 'O')):  
+                #apply restrain to backbone atoms                             
+                force.addParticle(i, atom_crd.value_in_unit(nanometers)) 
+
+        system.addForce(force)
+        
+                                                  
     def add_posres(self,system,rest_type=1,rest_force=10):
         
         #rest_type=1 : all but hydrogen
@@ -354,72 +388,65 @@ class perform_md():
         #https://github.com/openmm/openmm/issues/3782
         # add backbone position restraints
 
+        have_external=False
         force_index = None
         for i in range(self.system.getNumForces()):
             force = self.system.getForce(i)
             if isinstance(force, CustomExternalForce):
                 print("     Removing previous CustomExternalForce", file=sys.stdout , flush=True)
                 self.system.removeForce(i)
+                self.context.reinitialize(preserveState=True)
                 force_index=i
                 break
-                
+        
+        _pr=False        
         if(force_index is None): 
            print("     There is no CustomExternalForce", file=sys.stdout , flush=True)
+           _pr=True
         
    
-        if(rest_type!=4):
-           force = CustomExternalForce("k*periodicdistance(x, y, z, x0, y0, z0)^2")
-           #force_amount = self.restraint_force * kilocalories_per_mole/angstroms**2
-           force_amount = rest_force * kilocalories_per_mole/angstroms**2
-           force.addGlobalParameter("k", force_amount)
-           force.addPerParticleParameter("x0")
-           force.addPerParticleParameter("y0")
-           force.addPerParticleParameter("z0")
-        
-           pos=self.modeller.positions
-           atoms=self.modeller.topology.atoms()
-        
+        if(rest_type!=4 and rest_force!=0):
+   
            #atom.name,atom.element,atom.element.symbol,atom.residue,atom.residue.name,atom.id
            #H2 <Element hydrogen> H <Residue 488 (HOH) of chain 2> HOH 1524
            if(rest_type==1): 
               print("     Applying restraint to heavy atoms", file=sys.stdout , flush=True)
+              self.add_force(rest_force,system,rest_type)
+              have_external=True
+                 
            elif(rest_type==2): 
               print("     Applying restraint to heavy atoms if they are not on water or are not ions", file=sys.stdout , flush=True)
-           elif(rest_type==3): 
-              if(rest_force!=0):
-                 print("     Applying restraint to protein backbone atoms", file=sys.stdout , flush=True)  
-           if(rest_type!=4): 
-              if(rest_force!=0):  
-                 print("       Restraint force constant k={} ".format(force_amount), file=sys.stdout , flush=True)
+              self.add_force(rest_force,system,rest_type)
+              have_external=True
+              
+           elif(rest_type==3 and self.isprotein): 
+              self.add_force(rest_force,system,rest_type)
+              have_external=True
+              print("     Applying restraint to protein backbone atoms", file=sys.stdout , flush=True)
+              #print("       Restraint force constant k={} ".format(force_amount), file=sys.stdout , flush=True)
+                 
+           #if(rest_type!=4): 
+           #   if(rest_force!=0):  
+           #       print("       Restraint force constant k={} ".format(force_amount), file=sys.stdout , flush=True)
 
-           for i, (atom_crd, atom) in enumerate(zip(pos, atoms )):
-            
-               if(rest_type==1 and atom.element.symbol!='H'):
-                   #apply restraint to all heavy atoms
-                   force.addParticle(i, atom_crd.value_in_unit(nanometers))
-               elif(rest_type==2 and 
-                    (atom.element.symbol!='H' and 
-                     atom.residue.name!='HOH' and 
-                     atom.name not in ('Na','Cl')) ):
-                   #apply restraint to all heavy atoms except water and ions
-                   force.addParticle(i, atom_crd.value_in_unit(nanometers))
-
-               elif(rest_type==3 and atom.name in  ('CA')): # ('CA', 'C', 'N', 'O')):  
-                    #apply restrain to backbone atoms                             
-                    force.addParticle(i, atom_crd.value_in_unit(nanometers)) 
-        
-           system.addForce(force)
            
-        else:
-           force_index = None
-           for i in range(self.system.getNumForces()):
-               force = self.system.getForce(i)
-               if isinstance(force, CustomExternalForce): 
-                  force_index=i
-                  break
+ 
+        force_index = None
+        for i in range(self.system.getNumForces()):
+            force = self.system.getForce(i)
+            if isinstance(force, CustomExternalForce): 
+                force_index=i
+                break
                   
-           if(force_index is None): print("     There is no CustomExternalForce", file=sys.stdout , flush=True)
+        if(force_index is None and rest_type==4 and not _pr): 
+            print("     There is no CustomExternalForce", file=sys.stdout , flush=True)
+        if(force_index is not None): 
+            self.context.reinitialize(preserveState=True)
+            print(f"     Reinitialized context.\n", file=sys.stdout , flush=True)
             
+
+
+
      
          
     def set_up_context(self,rest_type=1,
@@ -686,31 +713,39 @@ class perform_md():
        volume = cst.getPeriodicBoxVolume()
        vol = volume._value                                             
        print(f"     Start equilibrating \n", file=sys.stdout , flush=True)  
-               
+     
        if(self.report_equib and self.writetrj):          
           traj_reporter,ftail=self.sim_reporters(self.equib_traj, self.Rsteps)
           self.equib_traj=self.equib_traj+ftail
 
        if(not self.writetrj):
-          self.equib_selint=select_equal_intervals(self.Rsim,5,maxval=400)
-                         
+          if(len(self.Rsim)!=1):
+             self.equib_selint=select_equal_intervals(self.Rsim,5,maxval=400)
+          else: self.equib_selint=self.Rsim
+                            
        tsteps=0   
+              
        # equilibrate
        for i,rest in enumerate(self.Rsim): 
-           newk=rest*kilocalories_per_mole/angstroms**2    
-           if(rest==0):
-              #perform a little bit more with k=0
-              old_rsteps=self.Rsteps
-              self.Rsteps=self.Rsteps*2
+            
+           if(len(self.Rsim)!=1): 
+              newk=rest*kilocalories_per_mole/angstroms**2    
+              if(rest==0):
+                 #perform a little bit more with k=0
+                 old_rsteps=self.Rsteps
+                 self.Rsteps=self.Rsteps*2
                
-           print(f"     ({i:^3}) {'Restraint constant =':<2} {rest:^6} kcal/(A**2 mol) {'|':^3} {'Nsteps =':<2} {self.Rsteps} {'|':^3} {'Volume =':<2}{vol:.4f} nm^3 ", file=sys.stdout , flush=True)
-
+              print(f"     ({i:^3}) {'Restraint constant =':<2} {rest:^6} kcal/(A**2 mol) {'|':^3} {'Nsteps =':<2} {self.Rsteps} {'|':^3} {'Volume =':<2}{vol:.4f} nm^3 ", file=sys.stdout , flush=True)
+        
+           #else:
+           #  print(f"     ({i:^3}) {'Nsteps =':<2} {self.Rsteps} {'|':^3} {'Volume =':<2}{vol:.4f} nm^3 ", file=sys.stdout , flush=True)
+           
            self.simulation.step(self.Rsteps)
            
            collect=False
            
-           #if(tsteps!=0 and tsteps%self.report_int==0): collect=True  
-           if(tsteps!=0 and self.equib_selint is not None): 
+           if(len(self.Rsim)==1): collect=True  
+           elif(tsteps!=0 and self.equib_selint is not None): 
               if(float(rest) in self.equib_selint): collect=True       
               
            if(not self.writetrj and collect): 
@@ -724,17 +759,24 @@ class perform_md():
            #get volume
            cst = self.context.getState()
            volume = cst.getPeriodicBoxVolume()
-           vol = volume._value                                 
-           #change restrained value
-           self.context.setParameter('k', newk)
-           tsteps=tsteps+self.Rsteps
-           if(rest==0): self.Rsteps=old_rsteps
-       
+           vol = volume._value     
+           if(len(self.Rsim)!=1):                            
+              #change restrained value
+              self.context.setParameter('k', newk)
+              tsteps=tsteps+self.Rsteps
+              if(rest==0): self.Rsteps=old_rsteps
+
+           else:
+              print(f"     ({i:^3}) {'Nsteps =':<2} {self.Rsteps} {'|':^3} {'Volume =':<2}{vol:.4f} nm^3 ", file=sys.stdout , flush=True) 
+              
        
        print('\n', file=sys.stdout , flush=True)
-       print(f"     Total number of equilibration steps requested is {self.eq_steps}", file=sys.stdout , flush=True) 
-       print(f"     Equilibration is performed in {tsteps} steps\n", file=sys.stdout , flush=True)
        
+       if(len(self.Rsim)!=1): 
+          print(f"     Total number of equilibration steps requested is {self.eq_steps}", file=sys.stdout , flush=True)
+          print(f"     Equilibration is performed in {tsteps} steps\n", file=sys.stdout , flush=True)
+       else:
+          print(f"     Equilibration is performed in {self.eq_steps} steps\n", file=sys.stdout , flush=True)
        
        #after equilibration get the current simulation state
        self.eq_state = self.context.getState(getVelocities=True, 
@@ -853,7 +895,7 @@ class perform_md():
        #2: restraint to heavy atoms if they are not on water or are not ions
        #3: restrain on protein backbone
        #4: no restrain
-       if(self.box_sim): rtype=[1,4] 
+       if(self.box_sim or not self.isprotein): rtype=[1,4] 
        else: 
           rtype=[1,2,3,4]
           if(not self.explicit): rtype=[1,3,4]
@@ -872,8 +914,8 @@ class perform_md():
                                   
            else:
               self.add_posres(self.system,rest_type=r,rest_force=10)
-              self.context.reinitialize(preserveState=True) 
-              print(f"     Reinitialized context.\n", file=sys.stdout , flush=True)
+              #self.context.reinitialize(preserveState=True) 
+              #print(f"     Reinitialized context.\n", file=sys.stdout , flush=True)
                                                
            isfinal=False
            if(i==len(rtype)-1):isfinal=True
@@ -905,8 +947,8 @@ class perform_md():
 
        #backbone
        self.add_posres(self.system,rest_type=3,rest_force=self.restraint_force)
-       self.context.reinitialize(preserveState=True)
-       print(f"     Reinitialized context.\n", file=sys.stdout , flush=True)
+       #self.context.reinitialize(preserveState=True)
+       #print(f"     Reinitialized context.\n", file=sys.stdout , flush=True)
        
        self.warm_up_nvt(idx=step)
 
@@ -940,6 +982,20 @@ class perform_md():
         
        self.temp=self.Tsim[-1]  
 
+       #first check if have applied any restraint
+       force_index = None
+       for i in range(self.system.getNumForces()):
+           force = self.system.getForce(i)
+           #print(f"force : {force}")
+           if isinstance(force, CustomExternalForce): 
+              force_index=i
+              break
+              
+       if(force_index is None):
+          #make sure to run npt without restraints
+          self.Rsim=[0]
+          self.Rsteps=self.eq_steps
+              
        if(isnpt and self.system.usesPeriodicBoundaryConditions()):
           print(f"     Using MonteCarloBarostat at 1bar & T={self.temp}. ", file=sys.stdout , flush=True)
           from openmm import MonteCarloBarostat
@@ -950,6 +1006,7 @@ class perform_md():
        force_index = None
        for i in range(self.system.getNumForces()):
            force = self.system.getForce(i)
+           #print(f"force: {force}")
            if isinstance(force, CustomExternalForce): 
               force_index=i
               break
@@ -997,7 +1054,7 @@ class perform_md():
                  break
 
        self.context.reinitialize(preserveState=True)
-                                                   
+                                                 
        self.production(idx=step)    
        
        print('   Finished simulation...', file=sys.stdout , flush=True)
