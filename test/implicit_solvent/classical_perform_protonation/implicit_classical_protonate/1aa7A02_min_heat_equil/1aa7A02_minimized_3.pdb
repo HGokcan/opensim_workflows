@@ -1,4 +1,4 @@
-REMARK   1 CREATED WITH OPENMM 8.2, 2025-12-24
+REMARK   1 CREATED WITH OPENMM 8.2, 2026-01-18
 ATOM      1  N   VAL A   1      26.905  36.793  54.577  1.00  0.00           N  
 ATOM      2  H1  VAL A   1      26.987  36.675  55.577  1.00  0.00           H  
 ATOM      3  H2  VAL A   1      26.222  37.523  54.434  1.00  0.00           H  

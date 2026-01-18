@@ -74,8 +74,8 @@ Minimizing ...
      Step 2.
 
      Removing previous CustomExternalForce
-     Applying restraint to protein backbone atoms
        Restraint force constant k=10 kcal/(A**2 mol) 
+     Applying restraint to protein backbone atoms
      Reinitialized context.
 
 
@@ -89,8 +89,6 @@ Minimizing ...
 
      Removing previous CustomExternalForce
      There is no CustomExternalForce
-     Reinitialized context.
-
 
 
      Start minimizing     |  System volume =8.0000 nm^3
@@ -106,8 +104,8 @@ Warming up the system ...
      Step 4.
 
      There is no CustomExternalForce
-     Applying restraint to protein backbone atoms
        Restraint force constant k=500.0 kcal/(A**2 mol) 
+     Applying restraint to protein backbone atoms
      Reinitialized context.
 
      Start heating...
@@ -308,7 +306,7 @@ Aligned trajectories for production can be found under:
    implicit_classical_protonate/1aa7A02_production
 
 
-Total time for openmm system preparation & simulation = 0.35 min ...
+Total time for openmm system preparation & simulation = 0.34 min ...
 
 ==========================================================================================
 
