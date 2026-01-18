@@ -254,7 +254,8 @@ class build_box():
           a=self.box_a
           b=self.box_b
           c=self.box_c
-          e=self.edge/2
+          #e=self.edge/2
+          e=0.0
 
           """
           if(self.center_mol_file is not None and 
