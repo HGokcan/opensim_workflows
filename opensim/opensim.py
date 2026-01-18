@@ -44,6 +44,7 @@ class calculation_settings():
        self.aimnetsol=False
        self.mlpot_name='aimnet2'
        self.theory='b973c'
+       self.custom_aimnet=False
        
        #define default model paths
        root = os.path.dirname(os.path.abspath(__file__))
@@ -422,6 +423,8 @@ class calculation_settings():
        if('frms' in config.keys()): self.frms=float(config['frms'])
        if('theory' in config.keys()): self.theory=config['theory']              
        
+       if('custom_aimnet' in config.keys()): self.custom_aimnet=config['custom_aimnet'] 
+
        #ML model path and device
        if (self.mlpot):
           
@@ -445,11 +448,12 @@ class calculation_settings():
                if(self.theory=='b973c'): model_file= 'aimnet2_b973c_0.jpt' #'aimnet2_b973c_ens.jpt'
                else: model_file='aimnet2_wb97m-d3_0.jpt' #'aimnet2_wb97m-d3_ens.jpt' 
        
-
-          else:
-            #mace
-            model_file=self.mlpot_name+".model"             
-
+          elif(self.custom_aimnet):
+              model_file=self.mlpot_name+'.jpt'
+              
+          elif('mace' in str(self.mlpot_name).lower()):
+               model_file=self.mlpot_name+".model"             
+               
           
           self.modelpath=os.path.join(self.mlips_path,model_file)      
        
