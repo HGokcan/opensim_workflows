@@ -44,9 +44,11 @@ class get_system:
        self.mlpot_name=settings.mlpot_name
        self.aimnetsol=settings.aimnetsol
        self.modelpath=settings.modelpath
+       self.custom_aimnet=settings.custom_aimnet
        self.ligcharge=ligchg
        self.protcharge=protchg
        self.total_chg=None
+       
        
        self.drift_restraint=settings.drift_restraint
        
@@ -57,7 +59,7 @@ class get_system:
        self.system_box_vectors=system_box_vectors
        
        self.platform=settings.platform
-       if(self.platform.getName()=='CUDA'): self.platform='cuda'
+       #if(self.platform.getName()=='CUDA'): self.platform='cuda'
        
        #implicit solvent terms
        
@@ -119,7 +121,7 @@ class get_system:
          else:
             mlplatform='gpu'       
          
-         if(self.mlpot_name=="aimnet2"):
+         if(self.mlpot_name=="aimnet2" or self.custom_aimnet):
             from openmmml.mlpotential import MLPotential, MLPotentialImpl, MLPotentialImplFactory 
             from opensim.aimnet2_potential import AIMNet2PotentialImplFactory
             MLPotential.registerImplFactory('aimnet2', AIMNet2PotentialImplFactory())
