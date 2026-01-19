@@ -76,8 +76,9 @@ class calculation_settings():
        
        self.chg_method='aimnet'
        
-       self.maxattempt=2
+       self.maxattempt=1
        self.tolerance=0.05 #hartrees
+       self.min_steps=1000
        self.nsteps=10000 #md steps
        self.step_size=0.002
        self.heat_steps=5000
@@ -401,6 +402,7 @@ class calculation_settings():
        if('temperature' in config.keys()): self.temperature=float(config['temperature'])
        if('restraint_force' in config.keys()): self.restraint_force=float(config['restraint_force'])
        if('ensemble' in config.keys()): self.ensemble=str(config['ensemble']).lower()
+       if('min_steps' in config.keys()): self.min_steps=config['min_steps']
          
        '''
        ###############################################################################

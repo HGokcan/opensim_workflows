@@ -409,8 +409,8 @@ class get_system:
     def get_atom_ids(self):
     
         #find indices of protein and ligand atoms
-        non_prot_res=['HOH','WAT','NA','CL','K','UNK']
-        wat_salt=['HOH','WAT','NA','CL','K']
+        non_prot_res=['HOH','WAT','NA','CL','K','UNK', "Na", "Cl"]
+        wat_salt=['HOH','WAT','NA','CL','K', "Na", "Cl"]
         
         prot_residues=[r for r in self.modeller.topology.residues() if r.name not in non_prot_res]
         prot_atoms=[]

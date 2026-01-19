@@ -134,6 +134,7 @@ class simulation():
                                ismlpot=self.settings.mlpot,
                                pbc=self.settings.pbc,
                                ensemble=self.settings.ensemble,
+                               max_min_step=self.settings.min_steps,
                                box_vectors_array=self.box_vectors_array,
                                box_vectors_vec3=self.box_vectors_vec3,
                                mlpot=self.settings.mlpot,
