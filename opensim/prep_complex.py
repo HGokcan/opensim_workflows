@@ -119,7 +119,7 @@ class get_system:
          if(self.platform.getName()!='CUDA'):
             mlplatform='cpu'
          else:
-            mlplatform='gpu'       
+            mlplatform='cuda'       
          
          if(self.mlpot_name=="aimnet2" or self.custom_aimnet):
             from openmmml.mlpotential import MLPotential, MLPotentialImpl, MLPotentialImplFactory 
