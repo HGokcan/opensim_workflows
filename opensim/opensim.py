@@ -450,7 +450,6 @@ class calculation_settings():
        
           elif(self.custom_aimnet):
               model_file=self.mlpot_name+'.jpt'
-              
           elif('mace' in str(self.mlpot_name).lower()):
                model_file=self.mlpot_name+".model"             
                
