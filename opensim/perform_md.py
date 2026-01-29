@@ -265,7 +265,7 @@ class perform_md():
            structure.save(topfile, overwrite=True)
         
                     
-    def sim_reporters(self,intraj,interval,ismin=False,production=False,logtype='prod'):
+    def sim_reporters(self,intraj,interval,ismin=False):
      
        #-----------------------------------------------------------------------
        if(self.reporter_type=='pdb'):
@@ -342,16 +342,17 @@ class perform_md():
           self.simulation.reporters.append(traj_reporter) 
 
        #if(production):
-       if logtype=="prod": state_log=intraj+"prod.log"
-       elif logtype=="heat": state_log=intraj+"heat.log"
-       elif logtype=="equil": state_log=intraj+"equil.log"
+       #if logtype=="prod": state_log=intraj+"prod.log"
+       #elif logtype=="heat": state_log=intraj+"heat.log"
+       #elif logtype=="equil": state_log=intraj+"equil.log"
+       state_log=intraj+"mdlog"
        
        #Reporter for energies etc.
        from openmm.app import StateDataReporter
            
        state_reporter=StateDataReporter(state_log, 
                                            interval, 
-                                           step=False,
+                                           step=True,
                                            time=True,
                                            potentialEnergy=True, 
                                            kineticEnergy=True, 
@@ -657,13 +658,17 @@ class perform_md():
       
     def warm_up_nvt(self,idx=5):
 
+       #first, lets set the current time and step to 0 
+       self.context.setTime(0*picoseconds)
+       self.simulation.currentStep = 0
+       
        cst = self.context.getState()
        volume = cst.getPeriodicBoxVolume()  
        vol = volume._value
        print(f"     Start heating...\n", file=sys.stdout , flush=True)  
                
        if(self.report_heat and self.writetrj):
-          traj_reporter,ftail=self.sim_reporters(self.heat_traj,self.Tsteps,logtype='heat') 
+          traj_reporter,ftail=self.sim_reporters(self.heat_traj,self.Tsteps) 
           self.heat_traj=self.heat_traj+ftail
        if(not self.writetrj):
           self.heat_selint=select_equal_intervals(self.Tsim,5,minval=100)
@@ -732,6 +737,10 @@ class perform_md():
                  
     def equilibrate_npt(self,idx=6):  
 
+       #first, lets set the current time and step to 0 
+       self.context.setTime(0*picoseconds)
+       self.simulation.currentStep = 0
+       
        cst = self.context.getState()
        volume = cst.getPeriodicBoxVolume()
        vol = volume._value                                             
@@ -740,7 +749,7 @@ class perform_md():
        if(self.report_equib and self.writetrj):     
           if(len(self.Rsim)!=1): interval=self.Rsteps
           else:interval= self.report_int     
-          traj_reporter,ftail=self.sim_reporters(self.equib_traj,interval,logtype='equil')
+          traj_reporter,ftail=self.sim_reporters(self.equib_traj,interval)
           self.equib_traj=self.equib_traj+ftail
 
        if(not self.writetrj):
@@ -824,8 +833,12 @@ class perform_md():
 
     def production(self,idx=7):
     
+       #first, lets set the current time and step to 0 
+       self.context.setTime(0*picoseconds)
+       self.simulation.currentStep = 0
+       
        if(self.writetrj):
-          traj_reporter,ftail=self.sim_reporters(self.prod_traj, self.report_int,logtype='prod')
+          traj_reporter,ftail=self.sim_reporters(self.prod_traj, self.report_int)
           self.prod_traj=self.prod_traj+ftail
        simsteps=int(self.nsteps/self.report_int)  
 
