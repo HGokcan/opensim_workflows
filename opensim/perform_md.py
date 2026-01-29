@@ -109,7 +109,7 @@ class perform_md():
        #but in equib they used  500000 steps --> with 0.002ps total=1000ps=1ns
        #self.he_steps=500000  
        self.heat_steps=heat_steps
-       self.Tsim,self.Tsteps=get_array_val(0,temp,10,heat_steps)
+       self.Tsim,self.Tsteps=get_array_val(10,temp,10,heat_steps)
        
        self.restraint_force=restraint_force
        self.eq_steps=eq_steps  
@@ -120,8 +120,7 @@ class perform_md():
        self.report_heat=report_heat
        self.report_equib=report_equib
        
-       
-       #friction_coeff=step_size*25
+       #if(ismlpot): friction_coeff=step_size*
        self.friction_coeff = friction_coeff / picosecond
        
        self.integrator=None
@@ -266,8 +265,7 @@ class perform_md():
            structure.save(topfile, overwrite=True)
         
                     
-    #def sim_reporters(self,simtype='prod'):
-    def sim_reporters(self,intraj,interval,ismin=False):
+    def sim_reporters(self,intraj,interval,ismin=False,production=False,logtype='prod'):
      
        #-----------------------------------------------------------------------
        if(self.reporter_type=='pdb'):
@@ -339,10 +337,33 @@ class perform_md():
           ftail="h5"  
           if(ismin): 
              self.min_traj_files.append(traj)           
-       #-----------------------------------------------------------------------                                                                           
-       if(not ismin):                                                                                  
+       #-----------------------------------------------------------------------  
+       if(not ismin):                                                     
           self.simulation.reporters.append(traj_reporter) 
-          return traj_reporter,ftail                    
+
+       #if(production):
+       if logtype=="prod": state_log=intraj+"prod.log"
+       elif logtype=="heat": state_log=intraj+"heat.log"
+       elif logtype=="equil": state_log=intraj+"equil.log"
+       
+       #Reporter for energies etc.
+       from openmm.app import StateDataReporter
+           
+       state_reporter=StateDataReporter(state_log, 
+                                           interval, 
+                                           step=False,
+                                           time=True,
+                                           potentialEnergy=True, 
+                                           kineticEnergy=True, 
+                                           totalEnergy=True, 
+                                           temperature=True,
+                                           volume=True,
+                                           density=True,
+                                           separator=',')
+
+       self.simulation.reporters.append(state_reporter) 
+         
+       return traj_reporter,ftail                    
       
     def add_force(self,rest_force,system,rest_type):
     
@@ -605,13 +626,7 @@ class perform_md():
        self.sim_box = self.min_state.getPeriodicBoxVectors()
 
        
-       if self.writetrj:
-          #minf=self.min_traj+str(idx)+"."
-          #rtype=self.reporter_type
-          #self.reporter_type='pdb'
-          #traj_reporter=self.sim_reporters(minf,1,ismin=True)
-          #self.reporter_type=rtype
-          #last_min_traj=minf          
+       if self.writetrj:          
           outpdb=self.min_traj+str(idx)+".pdb"
 
           with open(outpdb, 'w') as f:
@@ -620,8 +635,6 @@ class perform_md():
                                  file=f, 
                                  keepIds=True)   
              
-          #destpdb=self.prepdir+'/'+outpdb                              
-          #os.rename(outpdb,destpdb)
           self.min_traj_files.append(outpdb) 
           last_min_traj=outpdb
                    
@@ -650,7 +663,7 @@ class perform_md():
        print(f"     Start heating...\n", file=sys.stdout , flush=True)  
                
        if(self.report_heat and self.writetrj):
-          traj_reporter,ftail=self.sim_reporters(self.heat_traj,self.Tsteps) 
+          traj_reporter,ftail=self.sim_reporters(self.heat_traj,self.Tsteps,logtype='heat') 
           self.heat_traj=self.heat_traj+ftail
        if(not self.writetrj):
           self.heat_selint=select_equal_intervals(self.Tsim,5,minval=100)
@@ -659,13 +672,19 @@ class perform_md():
        #restraints to backbone atoms  
 
        tsteps=0
+       #set velocities for a start at 10K which is the T we start at
+       self.context.setVelocitiesToTemperature(10*kelvin)
+       
        for i,T in enumerate(self.Tsim):
-
-           print(f"     ({i:^3}) {'Simulation Temperature (K) =':<2} {T:^6} {'|':^3} {'Nsteps =':<2} {self.Tsteps} {'|':^3} {'Volume =':<2}{vol:.4f} nm^3 ", file=sys.stdout , flush=True)
-      
+       
            if(i==len(self.Tsim)-1): 
-              #make it so we have exact value at last
-              self.Tsteps=self.heat_steps-tsteps
+              #find the remaining value 
+              #then do twice longer
+              self.Tsteps=2*(self.heat_steps-tsteps)
+         
+           print(f"     ({i:^3}) {'Simulation Temperature (K) =':<2} {T:^6} {'|':^3} {'Nsteps =':<2} {self.Tsteps} {'|':^3} {'Volume =':<2}{vol:.4f} nm^3 ", file=sys.stdout , flush=True)
+           self.integrator.setTemperature(T*kelvin)
+           #print(f"        TEMP={self.integrator.getTemperature()}" , file=sys.stdout , flush=True)  
                
            self.simulation.step(self.Tsteps)
            
@@ -681,11 +700,15 @@ class perform_md():
                self.confkeys.append(mykey)
                self.conformer_idx=self.conformer_idx+1 
            
-           self.integrator.setTemperature(T*kelvin)
+           
            cst = self.context.getState()
            volume = cst.getPeriodicBoxVolume()
            vol = volume._value
-           self.integrator.setTemperature(T)
+           
+           #if(i<len(self.Tsim)):
+           #   self.integrator.setTemperature(T*kelvin)
+           #   print(f"     setting temp T={T}\n", file=sys.stdout , flush=True)
+              
            tsteps=tsteps+self.Tsteps
  
 
@@ -714,8 +737,10 @@ class perform_md():
        vol = volume._value                                             
        print(f"     Start equilibrating \n", file=sys.stdout , flush=True)  
      
-       if(self.report_equib and self.writetrj):          
-          traj_reporter,ftail=self.sim_reporters(self.equib_traj, self.Rsteps)
+       if(self.report_equib and self.writetrj):     
+          if(len(self.Rsim)!=1): interval=self.Rsteps
+          else:interval= self.report_int     
+          traj_reporter,ftail=self.sim_reporters(self.equib_traj,interval,logtype='equil')
           self.equib_traj=self.equib_traj+ftail
 
        if(not self.writetrj):
@@ -724,7 +749,8 @@ class perform_md():
           else: self.equib_selint=self.Rsim
                             
        tsteps=0   
-              
+          
+       #print(f"        TEMP={self.integrator.getTemperature()}" , file=sys.stdout , flush=True)   
        # equilibrate
        for i,rest in enumerate(self.Rsim): 
             
@@ -737,6 +763,8 @@ class perform_md():
                
               print(f"     ({i:^3}) {'Restraint constant =':<2} {rest:^6} kcal/(A**2 mol) {'|':^3} {'Nsteps =':<2} {self.Rsteps} {'|':^3} {'Volume =':<2}{vol:.4f} nm^3 ", file=sys.stdout , flush=True)
         
+              self.context.setParameter('k', newk)
+              
            #else:
            #  print(f"     ({i:^3}) {'Nsteps =':<2} {self.Rsteps} {'|':^3} {'Volume =':<2}{vol:.4f} nm^3 ", file=sys.stdout , flush=True)
            
@@ -759,10 +787,11 @@ class perform_md():
            #get volume
            cst = self.context.getState()
            volume = cst.getPeriodicBoxVolume()
-           vol = volume._value     
+           vol = volume._value    
+            
            if(len(self.Rsim)!=1):                            
               #change restrained value
-              self.context.setParameter('k', newk)
+              #self.context.setParameter('k', newk)
               tsteps=tsteps+self.Rsteps
               if(rest==0): self.Rsteps=old_rsteps
 
@@ -796,7 +825,7 @@ class perform_md():
     def production(self,idx=7):
     
        if(self.writetrj):
-          traj_reporter,ftail=self.sim_reporters(self.prod_traj, self.report_int)
+          traj_reporter,ftail=self.sim_reporters(self.prod_traj, self.report_int,logtype='prod')
           self.prod_traj=self.prod_traj+ftail
        simsteps=int(self.nsteps/self.report_int)  
 
@@ -804,6 +833,7 @@ class perform_md():
        volume = cst.getPeriodicBoxVolume()                                                   
        vol = volume._value 
 
+       #print(f"        TEMP={self.integrator.getTemperature()}" , file=sys.stdout , flush=True)  
        print(f"     Start simulation with {self.nsteps} steps ...\n", file=sys.stdout , flush=True) 
        
        time=0
@@ -1000,8 +1030,9 @@ class perform_md():
           print(f"     Using MonteCarloBarostat at 1bar & T={self.temp}. ", file=sys.stdout , flush=True)
           from openmm import MonteCarloBarostat
           #target pressure, temperature for metropolis, MC attempt period
-          barostat = openmm.MonteCarloBarostat(1.0*bar, self.temp, 25)
-          self.system.addForce(MonteCarloBarostat(1*bar, 300*kelvin)) 
+          #barostat = openmm.MonteCarloBarostat(1.0*bar, self.temp*kelvin, 25)
+          self.system.addForce(MonteCarloBarostat(1*bar, self.temp*kelvin, 25)) 
+          
        
        force_index = None
        for i in range(self.system.getNumForces()):
@@ -1016,6 +1047,9 @@ class perform_md():
             
             
        self.context.reinitialize(preserveState=True) 
+       #if(isnpt and self.system.usesPeriodicBoundaryConditions()):
+       #   self.context.setParameter(MonteCarloBarostat.Temperature(), self.temp*kelvin)
+          
        print(f"     Reinitialized context.\n", file=sys.stdout , flush=True)
                                  
        self.equilibrate_npt(idx=step)
