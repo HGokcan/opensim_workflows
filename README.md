@@ -1,4 +1,12 @@
 # Simulations with opensim
+
+**A workflow for running protein–ligand complex simulations in OpenMM with classical force fields or the AIMNet2 and MACE machine-learned interatomic potentials (MLIPs).**
+
+> [!WARNING]
+> **THIS REPO IS CURRENTLY UNDER DEVELOPMENT.**
+> APIs, file formats and results may change without notice, and parts of the code have not yet been fully tested or validated. Use it at your own discretion, and check results carefully before relying on them in production or published work.
+
+
 Check out the [opensim documentation](./opensim_documentation.ipynb) for details. 
 
 #### RUN 
